@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 20:00 UTC",
+  "updated_at": "2026-11-29 07:24 UTC",
   "articles": [
     {
       "title": "중국 전기차 생산기지 커진다…성우하이텍·엠에스오토텍·엘앤에프·포스코퓨처엠 공급망 수혜 기대 - 핀포인트뉴스",
@@ -16,7 +16,7 @@
         "Supply / Order"
       ],
       "market": "KR",
-      "priority_score": 18,
+      "priority_score": 17,
       "priority": "A"
     },
     {
@@ -36,26 +36,6 @@
       ],
       "market": "KR",
       "priority_score": 15,
-      "priority": "A"
-    },
-    {
-      "title": "포스코, CATL과 리튬 장기공급계약…자원 확보 넘어 글로벌 판매 본격화 - 이코노미사이언스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbHJXYVE3Znp4WG9oZE1xLWVPRU01d0JVeDJSSzQzakowbHQ5b3Y2U0IycXpCNmVWRHN4b3JKdC15THMzeWVCbDhvV0l6QkRQenpIM2N4TWd1NzJpMzR4OExnWWV5MFViQk4yNWl5Yw?oc=5",
-      "source": "이코노미사이언스",
-      "published": "Fri, 27 Nov 2026 06:33:59 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "CATL",
-        "POSCO",
-        "Lithium",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 14,
       "priority": "A"
     },
     {
@@ -92,63 +72,6 @@
       "priority": "A"
     },
     {
-      "title": "Samsung SDI, LG Energy Solution Target Q2 2027 Mass Production of LFP Batteries for AI Data Center BBUs - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cERiZVpDRHhrOU5LdlFvUW56NU16MFkzS19VYlhWTm45ZjBwTVBlQUhyNGVSTElsNFp4TlVpRFM1MnBheVdKSHdTeVRLck02RW5SZExvbDdWMzJxVG8wZEVRMUVidll5U19UX0NadklKakIyOVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Thu, 26 Nov 2026 06:36:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "Samsung SDI",
-        "LFP"
-      ],
-      "market": "EN",
-      "priority_score": 14,
-      "priority": "A"
-    },
-    {
-      "title": "Samsung SDI, LG Energy Solution Target Q2 2027 for LFP BBU Production - IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IcWx6VkpybV83T1BPWTFUa2trak1wc0x2MjNhNnZIRmthZnFCVEQ2MHZIaVZ3WmVPblBmOEdpd1dsNEtMTHBkbms1ckxsVHY0dVYxZ0FoakxVZXM0aFl2LUhsWUsyS0kzVVZTLTVreVrSAXRBVV95cUxOZGo3U1R6R2RpQTJRQUNmaHBwQ0F4elNrUU5KRXpvUDkxeC1oM1JJSGtIMkN6Y1BueVl3aXg2UUtfbGd0Y05IYTQtQmJkRUZiUm9VaTFzZjNxN1lnWlRwTTFTQllwTldNMlQzS1l1UzVhcWxILQ?oc=5",
-      "source": "IT조선",
-      "published": "Thu, 26 Nov 2026 03:15:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "Samsung SDI",
-        "LFP"
-      ],
-      "market": "KR",
-      "priority_score": 14,
-      "priority": "A"
-    },
-    {
-      "title": "엘앤에프 | LFP 양산 확대와 1,515억원 전환사채 발행, 2027년 성장의 조건 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2N5Yk50VWlyTXF4OFZFRVllUkpBR2hvRlhDSDBBU0tBQnF0S19UVUg2NzdhVXl4Y2ZaelUzVklHbXd2TXg0WHJ5cjNsX3JfMFc2Z3pFc0N2ZjVfYjFtNFdKM3VjTlBtM1ZuaTVrUmE0TkJtSnZVWUlORnZzNms2NTQ0TlMxZ2pV?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "published": "Tue, 24 Nov 2026 07:26:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "Investment"
-      ],
-      "market": "KR",
-      "priority_score": 14,
-      "priority": "A"
-    },
-    {
       "title": "SK온, ESS 3차 입찰서 443㎿ 수주…삼성SDI와 양분 - 더트래커",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBycHFiZjFhdUh1T19QUVdKd1JsQnNPY1dlQzFXOXhLWUNENTE4Qk50QVY1Y3liREx1VEpjNEVvTHRCZXFsRjg3cmJCb2l0dXZHcS1JUW5ucS0?oc=5",
       "source": "더트래커",
@@ -168,7 +91,7 @@
     },
     {
       "title": "역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUDktdHpMdnRYcmNLRUtzMTdDSXZNTU9tN0ROLVJ6ay1FUDU3NFRaWTZzVDFaalVuUzF6Y3F1SFlmbFhEOEROSjlQSFlUQjdyejVNYnFfREVIWFpLRS1CQtIBYEFVX3lxTFAyUDktdHpMdnRYcmNLRUtzMTdDSXZNTU9tN0ROLVJ6ay1FUDU3NFRaWTZzVDFaalVuUzF6Y3F1SFlmbFhEOEROSjlQSFlUQjdyejVNYnFfREVIWFpLRS1CQg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QZmpGUlhqTmltbE1rLXZnNDVvNGVuakFtcER3OWpiUEtzVmhBVWNqUGtGblFHdVF4NFFTTTNPbGIyZ1hTRnEtbXlacDFFZkxkck1uRXV2ZkxQbVHSAWBBVV95cUxQMlA5LXR6THZ0WHJjS0VLczE3Q0l2TU1PbTdETi1SemstRVA1NzRUWlk2c1QxWmpVblMxemNxdUhZZmxYRDhETko5UEhZVEI3cno1TWJxX0RFSFhaS0UtQkI?oc=5",
       "source": "연합뉴스",
       "published": "Fri, 27 Nov 2026 00:54:51 GMT",
       "category": "customer",
@@ -185,17 +108,55 @@
       "priority": "A"
     },
     {
-      "title": "포스코퓨처엠 | LFP 양극재 생산라인 전환, 2027년 출하 증가가 이익으로 이어질 조건 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFVpTVdRampyQWJpdXJYTXVJbXZmUUhzQjF4eWN3VmpRTDJoWEVTMi0tYmVFM0F5YVFpUXlJOGFQUl9BNWNzQWN4V0YtU3dfbWlReUloNEFBZGozN3d4RjloWWJkaGcybWhFcHBWc2FmYUZVbDZIRHFPUzdvakdHRzBZLU9KVlJX?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "published": "Tue, 24 Nov 2026 07:06:00 GMT",
-      "category": "material",
+      "title": "삼성SDI, '정부 ESS 3차전' 63% 수주…SK온 37% 확보 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRUZhR3RNU0JHMFgzR05BeDdqUWpJdUctd2NRcHJkMnZvNXZKOG5jdlFVcFF5ejhiUXZBbUs1ek5SMFdtTm16TXhjUVhzbnEzOXhTWGJR?oc=5",
+      "source": "지디넷코리아",
+      "published": "Fri, 27 Nov 2026 00:22:29 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI",
+        "SK On",
+        "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "Samsung SDI, LG Energy Solution Target Q2 2027 Mass Production of LFP Batteries for AI Data Center BBUs - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cERiZVpDRHhrOU5LdlFvUW56NU16MFkzS19VYlhWTm45ZjBwTVBlQUhyNGVSTElsNFp4TlVpRFM1MnBheVdKSHdTeVRLck02RW5SZExvbDdWMzJxVG8wZEVRMUVidll5U19UX0NadklKakIyOVE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Thu, 26 Nov 2026 06:36:00 GMT",
+      "category": "customer",
       "categories": [
         "customer",
         "material"
       ],
       "tags": [
-        "POSCO",
+        "LG",
+        "Samsung SDI",
+        "LFP"
+      ],
+      "market": "EN",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "Samsung SDI, LG Energy Solution Target Q2 2027 for LFP BBU Production - IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IcWx6VkpybV83T1BPWTFUa2trak1wc0x2MjNhNnZIRmthZnFCVEQ2MHZIaVZ3WmVPblBmOEdpd1dsNEtMTHBkbms1ckxsVHY0dVYxZ0FoakxVZXM0aFl2LUhsWUsyS0kzVVZTLTVreVrSAXRBVV95cUxOZGo3U1R6R2RpQTJRQUNmaHBwQ0F4elNrUU5KRXpvUDkxeC1oM1JJSGtIMkN6Y1BueVl3aXg2UUtfbGd0Y05IYTQtQmJkRUZiUm9VaTFzZjNxN1lnWlRwTTFTQllwTldNMlQzS1l1UzVhcWxILQ?oc=5",
+      "source": "IT조선",
+      "published": "Thu, 26 Nov 2026 03:15:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "LG",
+        "Samsung SDI",
         "LFP"
       ],
       "market": "KR",
@@ -203,21 +164,20 @@
       "priority": "A"
     },
     {
-      "title": "유진투자 \"포스코퓨처엠 내년부터 실적 성장, 미국의 중국 규제 강화 영향\" - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Wa2U4LW1UTDN4WWtpS0dPa242SWtGNjRaT1d3M0lqM3JEM3hTTzMyZmJmUDhkdlpjWFZvSG1FTEUtVVFvZXE1MFRyQVR5VUpwVDRkbzRCdWpYcTFYMmlTblZGQjd3RGw4d3hVVTYwd2tHWDQ?oc=5",
-      "source": "비즈니스포스트",
-      "published": "Tue, 24 Nov 2026 00:35:06 GMT",
+      "title": "LG에너지솔루션, 46시리즈 수주잔고 440GWh 넘어⋯BMW·리비안 북미 공급 확대 - 엠투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jX2NGLTRpbHhPb3VHUHhBZjdVU2RSa0MzNlVadWlxWEUtc2tFbWNUS05UQlpZWnRHZmJvLXdzc21RRDduX251SmkxZDFFMlgxcklOckVXZXd4NGNXbkM3RmluT1d0cFZzWDYwb3ZrNA?oc=5",
+      "source": "엠투데이",
+      "published": "Sun, 29 Nov 2026 05:25:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "POSCO",
-        "Investment",
-        "Policy"
+        "LG",
+        "Supply / Order"
       ],
       "market": "KR",
-      "priority_score": 13,
+      "priority_score": 12,
       "priority": "A"
     },
     {
@@ -267,24 +227,6 @@
         "L&F",
         "LFP",
         "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 12,
-      "priority": "A"
-    },
-    {
-      "title": "The installed capacity of global power batteries in November: in the Ningde era, BYD surpassed Panasonic again. - Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWGFyX2tqNVVmY0QxVDFJVk9iOE1EUzlPYXZDRVViUjBZU19LU1hFZ3hxUWQ1RDZlM3kyam9GeTl5ek9ZdGhvT0J6VlFvU1ozdWlkaXBQcnFCTHNEdVpYVGdHZGZVdUl5Y2N6cDY5YTNZdmlJWVRTMXZCZkd6V0hhanB3UmZ1UERYRC0zVDM2UF9LRzdVSklOV080ZGM4c1RSdGF1bVpJQlpQVk42OE1jdGF1NXl4THYyYWZUYU5UUzFCTVBUcngtUDFOR1JqdFZReGpsZGxkWG9PTmdKUTNoR254aEFseGM5QnhUTkphOUFwSF8wOU1ZR0NjQTRnbVpZNzY2YklVa3ZpZWt5MV84SDVhM08?oc=5",
-      "source": "Shanghai Metals Market",
-      "published": "Thu, 26 Nov 2026 05:13:02 GMT",
-      "category": "sne",
-      "categories": [
-        "customer",
-        "sne"
-      ],
-      "tags": [
-        "BYD",
-        "Market"
       ],
       "market": "KR",
       "priority_score": 12,
@@ -371,6 +313,47 @@
       "priority": "B"
     },
     {
+      "title": "엘앤에프 LG에너지솔루션과 1조 LFP 양극재 공급계약, K배터리 3사 모두에 LFP 공급 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1X2pXU29wV3lGV0JCQU1CbDBYRDE4bXV3bUJfb19IZElKaVlJWTVUMnNiTWpMYlI2cG1GYWhKOHRLSjE2RmhBUTZiVEVwVXIzNzU1VzFCeXoxYWpjTXNUSTNkMlNXQ1dLR3Zkbkw1YS1PaUU?oc=5",
+      "source": "비즈니스포스트",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "LG",
+        "L&F",
+        "LFP",
+        "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 17,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프플러스, LFP 원료 공급망 강화... 고려아연, 멸종위기 곤충 복원 외 [시경Today-배터리·소재·정유] - 시장경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6LTZlbjFQay1SNUxOR0N5dmxWVjIxV2hGZVA2UnN3dmhiTFpIMXBacy1CSDZIVHkxMGtwTFgwb1N1dmNaN3QzS1kzV1BRNzhKYlJoSmZoRXlQSkh0d2p3eHBjdG9UenB2ZHZBODVWUlA?oc=5",
+      "source": "시장경제신문",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "L&F Plus",
+        "L&F",
+        "LFP",
+        "Supply / Order",
+        "Market"
+      ],
+      "market": "KR",
+      "priority_score": 17,
+      "priority": "B"
+    },
+    {
       "title": "엘앤에프, 1,515억원 규모 CB 발행…“NCM·LFP 사업 재원 확보” - IT비즈뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdnNTdUdydVhFb29nUUFXMTNHOTN6M1pKSUNLOWtGUzh4Y0RLY3hMRjVPNUx2ZXI4ejRMOXFwNUVvUnpVSFhmWTY5TXZpWUhFOTFXNVRuWlhqT21tX3FmUnNxdmMwZGpuVEUyag?oc=5",
       "source": "IT비즈뉴스",
@@ -415,6 +398,26 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeVlxTUZmakJBLTN6QnVLSlNicnVENm9mNk9ua2ZlZU9Sc0d4M2Q2cmdYV09zdzdta0l3WE9CMlgxdVlJUXBsN2pPZlQtY1JuSDBiSUJCcWJoUmZ3ZC1FUVR6aXpOcjc2ZXZIX3M4N3NQZjY4SGc?oc=5",
       "source": "데일리카",
       "published": "Thu, 19 Nov 2026 08:57:30 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "L&F",
+        "LFP",
+        "NCM",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 16,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 1515억 전환사채 발행…NCM·LFP 동시 확대 '실탄' 확보 - 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUTdBQnBYTVNGckRzVUxMMmJiSlFTdkw2VWZoYkhQOHN5cXNuYlBLb1RyMXBOcXNzTi1UYjljT3Z2SlcwaHY4ZjRDeWxuMkRHb2FmTEFhVWZONVM1WWFLTV9DQkpEUkVzTWpleExlZWo1UFN3UDY3LVVXT1lMb2Y0YQ?oc=5",
+      "source": "이데일리",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "customer",
       "categories": [
         "customer",
@@ -720,25 +723,6 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프, 배터리 3사 모두 잡았다…LG엔솔과 1조원대 LFP 공급계약 - 쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41TEJqRzBTcHpoQ0ZNRGZDd3NnVG9Sd0Q4SEdNNVNfM2VWWTFCR2Yydko0NG85amZtWFEyUnlLdXhPZnRZdVd2OTV2XzEwRGNsMUJxeEhCcU1sdWo1QmU0d0FJcw?oc=5",
-      "source": "쿠키뉴스",
-      "published": "Wed, 11 Nov 2026 02:41:59 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 13,
-      "priority": "B"
-    },
-    {
       "title": "엘앤에프, 대구에 LFP 양극재 연산 6만t 추가 증설 승부수 띄우나 - 매일신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6bEhwVVNZV3QyUWhjOUtobEU4d2FvMmN4aV83Z1F3RjNSeklZR0NmMEhNRnhwWjNrc01uYlJxUFZPald1WlJvVEJyS0daMi1TeGExbnNVNjB0TzF1NWZVdDdR?oc=5",
       "source": "매일신문",
@@ -780,7 +764,7 @@
       "title": "엘앤에프, 3분기 영업손실 265억…대규모 LFP 양극재 수주 성과 - 이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wV2dsWTNKVUhJWHp5bXktM3FhR3ltYVNsNTNIYXFoSFV3UVZ5YWUzMnFDSDFocW91cmJvMUJTck96VXFURGkzTWlhampudGhhUmxFVg?oc=5",
       "source": "이투데이",
-      "published": "Thu, 05 Nov 2026 07:44:00 GMT",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
       "category": "customer",
       "categories": [
         "customer",
@@ -892,84 +876,6 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프, LG엔솔과 1조원대 LFP 양극재 장기 공급계약…배터리 3사와 협력 By EBN - Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpN21GQVl5MmFOV0hhSDFySnhRWkpGMXVfS2ZmZ0JYTUNrNWNHSmc2UUJHdURYUTI3cnpJTWl5cjdSRGhHR2VtX1BpMlo2SGw0NXNrd1JCUHRqaDg2amEtU0l4YXlKaG43My1TY2hydlQ?oc=5",
-      "source": "Investing.com 한국어",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 13,
-      "priority": "B"
-    },
-    {
-      "title": "엘앤에프, LG엔솔과 LFP 공급계약 체결…2028년부터 4년간 공급 - 뉴스락",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZVdTazNnSkpmelBtVUNqbFFwRTE5Z3JPQ0hCODZiRHI5TmUwVDRMT2RIYzdUem9iOG9nTHBIYjRLazRVclpsMzRUdEdzWDI5YWZ0NzVVbDRtUXRoMERVRlhmZkcySFlDVGU5ZQ?oc=5",
-      "source": "뉴스락",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 13,
-      "priority": "B"
-    },
-    {
-      "title": "엘앤에프, LG에너지솔루션에 2028년부터 4년간 LFP 양극재 공급…계약 규모 1조349억원 - 마켓잉크",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92VFc5MWM3QmFYREVIeFk3MFBuclQycm8xd0RCcEl0TzJlTzJRbzIwWU9zM1BSUlNrRGoyaWFva1Z2VWNjTlVDUE1jVUMxTjBxWnA1N2FqTmpteW5GQ1VJMjk2aFc4TXRETEM5cTFIZw?oc=5",
-      "source": "마켓잉크",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 13,
-      "priority": "B"
-    },
-    {
-      "title": "엘앤에프, LG에너지솔루션과 LFP 양극재 장기 공급 계약…2028~2031년 약 1조350억 규모 - 테크월드",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CUGV3dFhsZGxSXzJGaEo1Zk1vZl9ENzNDRml5MlY3Mzl2Wlg0S0tfdm56UThWaEtPRXFmYUg5eTBsQ25OSlZFTmdYREVUOXM1c1NBWWNfRWp0RXYtMlUzVGRncDN3SzVU?oc=5",
-      "source": "테크월드",
-      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 13,
-      "priority": "B"
-    },
-    {
       "title": "L&F clinches $778 mln LFP cathode deal with LG Energy Solution - Aju Press",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJb2s2bzZ1RTNOVldPT2dmWF9WWnFtNDJpNzdlNkRtVnA0ZHdTMV9zaEljSm41dm96OUxsbXlMel8xajdCLTFadmFLUWt3RjVpOW9QdlUzUnc0dXfSAVdBVV95cUxOZDM1R0g4WFdYRi04cEJkNzhyVWFCYUk0eGhvNkd6NVNrRHpkLUZDeVhSSkVjMEZyMW10dXR5b2diaG85eXpleUU5UEpyU3Q1VXdQZ2YxM2c?oc=5",
       "source": "Aju Press",
@@ -1011,7 +917,7 @@
       "title": "엘앤에프, 전환사채 1515억 원 발행… 이차전지 양극재 생산 확대 - 한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01MWlPbGt6N095bXYxcV8tOFpqbVZLaEZJbWwtWUFlYV8xc1VWajZxanE4SUI3QWpGOGdXX2hPM1dMYi1nelFZS0ZrdGl3VFQwRHZKdlg2WkpRS3hVTThHRjVuZEtyNGJ2bEZ0ODdR0gFzQVVfeXFMT1BLcUdjbWF3SHlHbXUtM2wzSGp3MmRvQWhyODVISVY4SjI2ZFY2bTZ3U1BLek41dmhUdHEtRDRCMF80N195NmowY0hNdld6aWcxc2pUYktwcTk5YnN5SnZ1bHNRNW0yMzZ5cjU4QjNzOFhVRQ?oc=5",
       "source": "한국일보",
-      "published": "Fri, 20 Nov 2026 05:40:00 GMT",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
@@ -1019,6 +925,27 @@
       "tags": [
         "L&F",
         "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 12,
+      "priority": "B"
+    },
+    {
+      "title": "포스코그룹, CATL과 3년간 리튬 공급계약…중국 배터리 시장 공략 강화 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rc25DQUFoNlZhNXp0Q0RjaUxSYkU0Q2lmZGNzSkZZTU1WQzdfVmJjNTRsVHY2bDdGdkQzYVBHVlVIdG9zMW5Neg?oc=5",
+      "source": "브레이크뉴스",
+      "published": "Thu, 19 Nov 2026 01:35:13 GMT",
+      "category": "material",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "CATL",
+        "POSCO",
+        "Lithium",
+        "Supply / Order",
+        "Market"
       ],
       "market": "KR",
       "priority_score": 12,
@@ -1139,25 +1066,6 @@
       "priority": "B"
     },
     {
-      "title": "POSCO Future M Expands 7-Year Supply to LG Energy Solution with LFP - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGJDU3Rra0tTZUdrN05hNHdyZjlZZkQtVmhIbEdnYTA5cTlyV2c0MXN1eGRYdTdPSHROQkZjQ1ppeGpGYXk3eFB2T0NqQm9YNEs3N0VRWFFUblo5Q0dGc0RZdElCZ2g4MlZmNUc3YjJ1ZjQ3LWFnbnk2ZFVic0Q0OEF4Ykt3ZmV4?oc=5",
-      "source": "조선일보",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "material",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "LG",
-        "LFP"
-      ],
-      "market": "EN",
-      "priority_score": 12,
-      "priority": "B"
-    },
-    {
       "title": "엘앤에프, 전환사채 결정 합계 2,715억원·기말 현금 3,828.8억원으로 드러난 조달 의존과 회수 리스크 - 데일리연합",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nNTAtV1hMYVJmV3dBdDFlc3dzd2J0UXdQM2F1MTJZSTBBd2VJOWdZQXlGemZORS1qTlhmVWJJcWk0S3RrTzgwTW9tQ3JDZzMza0xuaGppWUZEZDQ?oc=5",
       "source": "데일리연합",
@@ -1210,37 +1118,93 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프, 사모 전환사채 200억원 발행 결정 - 비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zWV9CdGtnU0RXaFJKMEhVS0RHeWV1bjF3bXBlaE1IRnBGSmpoTG9qVDRKOHBkbFJ1bjZxUkdXTDB0MVQyS3BZZjdMQWg0Y3pTanJjXzVKVWlvUUZVZ21qQlhNb05KQQ?oc=5",
-      "source": "비건뉴스",
-      "published": "Thu, 26 Nov 2026 11:25:05 GMT",
-      "category": "customer",
+      "title": "The installed capacity of global power batteries in November: in the Ningde era, BYD surpassed Panasonic again. - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWGFyX2tqNVVmY0QxVDFJVk9iOE1EUzlPYXZDRVViUjBZU19LU1hFZ3hxUWQ1RDZlM3kyam9GeTl5ek9ZdGhvT0J6VlFvU1ozdWlkaXBQcnFCTHNEdVpYVGdHZGZVdUl5Y2N6cDY5YTNZdmlJWVRTMXZCZkd6V0hhanB3UmZ1UERYRC0zVDM2UF9LRzdVSklOV080ZGM4c1RSdGF1bVpJQlpQVk42OE1jdGF1NXl4THYyYWZUYU5UUzFCTVBUcngtUDFOR1JqdFZReGpsZGxkWG9PTmdKUTNoR254aEFseGM5QnhUTkphOUFwSF8wOU1ZR0NjQTRnbVpZNzY2YklVa3ZpZWt5MV84SDVhM08?oc=5",
+      "source": "Shanghai Metals Market",
+      "published": "Thu, 26 Nov 2026 05:13:02 GMT",
+      "category": "sne",
       "categories": [
-        "customer"
+        "customer",
+        "sne"
       ],
       "tags": [
-        "L&F",
-        "Investment"
+        "BYD",
+        "Market"
       ],
       "market": "KR",
       "priority_score": 11,
       "priority": "B"
     },
     {
-      "title": "CATL 영향력 약화 속 샤오펑 ‘배터리 팩 자체 생산’… 中 완성차 脫 CATL 가속 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHNzZlYtUUVkNDRIVzdEV0RGeTNCZnhEUVNuRjd3Mi1zaFJ6d3Z6Y2RLMjZ1OExkNjdFTWJINGJZakNVY3JJYUQxT0M3ang0UjEyYmJ0UGpNcWgzUm5CTDVPU1RxeHFrVHFRTmM3Z1NpM0xHODc1TE1heVlBbWY5TjBHM0NMY2M?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "Wed, 25 Nov 2026 21:25:00 GMT",
+      "title": "[리포트 브리핑]엘앤에프, '하방을 받치는 LFP, 상방을 여는 하이니켈' 목표가 90,000원 - 흥국증권 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pZEs4dm9ORW9nUGU0dWlyejJsOXNjQnlGaW9OT1VkZGdsOEJqd1NCOXFzWThieXktRVhsc0d6ckQ0Qm9mSHYyYk9wV2lTOXROaHQta0VYdkI5MGsw?oc=5",
+      "source": "뉴스핌",
+      "published": "Mon, 23 Nov 2026 03:14:00 GMT",
       "category": "customer",
       "categories": [
-        "customer"
+        "customer",
+        "material"
       ],
       "tags": [
-        "CATL"
+        "L&F",
+        "LFP"
       ],
       "market": "KR",
       "priority_score": 11,
       "priority": "B"
+    },
+    {
+      "title": "에코프로비엠, LFP 본격 참전…수주 속도·캐파 확대 관건 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xbnFTRldHcVJmZDRHMGFGaDU5Qmx6bFlSQnhUdU5GODlpNHNYeEdGN1NOakVXOU9Da21LLUQwcHlzV3VzY25BNF9ua2VZNTBVYXlOelZn?oc=5",
+      "source": "지디넷코리아",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "EcoPro",
+        "LFP",
+        "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "[모닝 리포트] \"엘앤에프, 실적 부진에도 LFP 확장 주목\" - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWjNwMUVmV2pkaGVwTGVzdThYcGt1aHBmNjhXQzIwZGNwRHZZS2x5bU1kY3FBV0pUNllXc3hRaXk0RmxhdmNfajJYRFpwSVNPdnVPTlU4anoyZHVZ?oc=5",
+      "source": "뉴스핌",
+      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "L&F",
+        "LFP"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "North Carolina bans lithium-ion batteries from landfills starting Dec. 1 - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXp0dlRfT3F5WFNsVTZQdjY5dk5RYjZYLUdRN3F3MUNMNE0wSlc5a3BObGNXMWFGbS1nYUt1cjdFZjRTU05YRHpJSjlCeDlqSE5sSXhGMnpPUGRUV3hlczc1WWhGUXlnWGpUdHlaenBSRXBzOVpESWgyTXFlSEVTNFRtWWNndmNZM094anRB?oc=5",
+      "source": "Yahoo",
+      "published": "Sat, 28 Nov 2026 21:10:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
     },
     {
       "title": "New state law: Lithium-ion batteries banned from North Carolina landfills starting Dec. 1 - ABC11 News",
@@ -1259,45 +1223,13 @@
       "priority": "C"
     },
     {
-      "title": "폐배터리에 리튬 이온 채웠더니…새 배터리 성능 99% 회복 - DongA Science",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUjVDczlGd1VQOGRyOE1FQWFFUjFDbmtzNFk2TGR2SEtlVDY5NTBHa2NKTTFaNDY0ckUwSnJoclpncWw0aFpqTDNSZWFZd0F3Tl9CUw?oc=5",
-      "source": "DongA Science",
-      "published": "Fri, 27 Nov 2026 23:00:00 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "파나소닉 에너지 쓴맛 코팅 코인형 리튬전지, 일본 경제산업성 '플러스 안신' 등 국내 5관왕 달성 - https://www.2news.co.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxLVlMUjV2VWFTVUJiM09QZ2t0aC1WeURfbldDU2Y3OUFEYWNFNno4WmRFSWNkLTVYOThHY3Z5R3l4a3BJdGtsRzNmSFFUZ0Y5cmlNdGR4NXlMdHpWeVMyRXJrUjl0T1Jf?oc=5",
-      "source": "https://www.2news.co.kr/",
-      "published": "Fri, 27 Nov 2026 22:14:59 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
       "title": "전기차 대신 ESS로 눈 돌리는 배터리 3사…공장 가동률 방어 나섰다 - 더트래커",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sZkpYTk5FZHIyemR5ZkFhbXRQMGI1M1RlLUJoLU1obG8wUHhpQU1VQkFFR0RrXzhqS1o1VlJBNEdFckNVWF9GcEs5TDJtNGYtTXJpaXloNFQ?oc=5",
       "source": "더트래커",
       "published": "Fri, 27 Nov 2026 08:24:08 GMT",
-      "category": "customer",
+      "category": "material",
       "categories": [
-        "customer"
+        "material"
       ],
       "tags": [],
       "market": "KR",
@@ -1321,16 +1253,16 @@
       "priority": "C"
     },
     {
-      "title": "[특징주] 에코프로비엠, 차세대 배터리 관심 속 장중 두 자릿수 강세 - 와이드경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dnY0RjBvT3lNQWlXU2FTX2xjbU9WbWFKMTA1cF9PN094Nzd3VlBldXlfUVRwRmJPb2lhSE84b0swMTZtOWpXdXhHSlBwYzNZY1RWQVNVN3B1eGU2UlFLNGdEdnNHV3Y5U0U0Tg?oc=5",
-      "source": "와이드경제",
-      "published": "Fri, 27 Nov 2026 02:16:01 GMT",
+      "title": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길 - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEpSamxSNzh4U1RTZGU0SVZCN0M3M2hNV3pxSzFsUnZobzBzdjJ2UThUbjhZRW1jemFaOHREbHduczd4ODRrQlJLakdXRnNWZ3g2eXlqeGk4bWJieFR4b2Q4OGNaMFh2QXdYQVhOVUhURE9CZURhNEt1R3AyUDE3VFhMdG14OXZWUHMzX0lrbw?oc=5",
+      "source": "Naver Blog",
+      "published": "Fri, 27 Nov 2026 00:02:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "EcoPro"
+        "Samsung SDI"
       ],
       "market": "KR",
       "priority_score": 6,
@@ -1354,22 +1286,6 @@
       "priority": "C"
     },
     {
-      "title": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길 - 딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLOEpWSzB2RUc2THBQdUNVdlRKQjQ3cmVXdGM2dEh3T3dKNzVYazlIVjA3Uzh1MldOV0Z1MlpBM1FXeU9DR1lHNjlQeGE3djA?oc=5",
-      "source": "딜사이트",
-      "published": "Thu, 26 Nov 2026 22:20:05 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Samsung SDI"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
       "title": "Deep dive: 'Cool the Earth by 1°C' — how BYD rose on batteries over 32 years to lead the world's EV market - CEO Economy",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPUDFEUU13MXhGdVVIRDg3WlZLMEtvbjd1c2dIcUVxdGZxelVtWk0wTG02RFBzTVdiem1EYy1YYTd1di1hcS1YTFFGMGprYWd5UlNCLXdid0R1NXlONWNqVnN2VXQxMkFpSi1tY2JOSWo?oc=5",
       "source": "CEO Economy",
@@ -1387,18 +1303,53 @@
       "priority": "C"
     },
     {
-      "title": "BYD Shark 6 confirmed as brand’s first CKD model in Malaysia, launching Q1 2027 - SoyaCincau",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTbE0wQTY4Q1VOSThvTVkxQXFxWW15ZWpFSkpnLWRHU1hfclFHWWVtZFlabDY2YzJCNXdRaGFoNmg5TFRzVXNlcmtENmRQNFVuTGxtVHhVLWtCRGZmOVdxTEtWLVRMNkJjd0VVbVJCUW4?oc=5",
-      "source": "SoyaCincau",
-      "published": "Thu, 26 Nov 2026 04:35:41 GMT",
+      "title": "포스코퓨처엠, 공급 계약·협력 확대…중장기 성장 기반 다졌다 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeF9ybGNzcFIzT2g4Qks2QU5CUnI4dWhPZXpEci1ITHZTSEhXbFpQSjZPaVZUMFBNR2oyUjlVaDhHVE9rdXNRS1NHWUFtSlpxcmlNcTVLdXdyanlRRV9Yd19PMDc?oc=5",
+      "source": "뉴스1",
+      "published": "Thu, 26 Nov 2026 01:00:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "BYD"
+        "POSCO",
+        "Supply / Order"
       ],
-      "market": "EN",
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "LG에너지솔루션, 북미 ESS 시장 공략…AI 에너지 플랫폼 기업 도약 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sN2pVSVdudXdLQ1lVU1R5NlhJOVVRamxrT2JTaG5nMzh1cmRKTTNpNll5Q0NzWEdTQmlzWWR6NDB3MXhraTZ6ZUsyLVJ5UQ?oc=5",
+      "source": "전자신문",
+      "published": "Thu, 26 Nov 2026 00:27:20 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "LG",
+        "Market"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "[배터리 ESS 빌드업] [LG에너지솔루션] ESS 공급과잉 부담, 美 대선에 쏠린 눈 - 딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xdkRGYkxaRXNGYUdlb252VWlCOU1vaE42dDFwdmw2X3Y2eTZFcHJXWW5HZEw1Q1V1RzdKSmstblZBd0kzVzVVZGs5TW9pYUk?oc=5",
+      "source": "딜사이트",
+      "published": "Wed, 25 Nov 2026 23:06:34 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "LG",
+        "Supply / Order"
+      ],
+      "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
@@ -1467,8 +1418,40 @@
       "priority": "C"
     },
     {
+      "title": "New battery generation from Forsee Power: ZEN 8 now with 173 Ah LFP cells - electrive.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnRmTmhlYmlWX1QxckFkSnFFWVJJTnRsQ29WdjZvdmk5YXFRUk9jU2tfR0tQeTFfZ3J4SFJablJ2dkV5R0Y2ZURUeXZUUmltX01fVGFuU1Q3LTdPbVRSTHR4bjdiYXhBazNBU0dvbGFOakxCbm1nYmJvbk9FNnBhaGVjeXlrdjhjNWdlNjQwMV9SREkxVHoxUlYzSjVVcHh2Rk9OVC0tN1JKR045eDBN?oc=5",
+      "source": "electrive.com",
+      "published": "Tue, 24 Nov 2026 14:00:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "LFP"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "LG에너지솔루션, 배터리 전 생애주기 관리 - 월간조선",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nNVdfRzBUdWJpZUtsbmNxUXR4dHpwTm1OUnhQb1NTUU5uN1RjWjRma0plM0lDd2pRQTVieVdJZ04tY1dQZHozZ0NqZVJ3ay0ta1NxaGJ0dGgwVVpaY0FtbFhHRU9NdjFvTEhQaQ?oc=5",
+      "source": "월간조선",
+      "published": "Tue, 24 Nov 2026 12:30:57 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "LG"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
       "title": "LG에너지솔루션, 中왕서방과 손잡고 글로벌 ESS 시장 공략 - 더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBMHRlanI5NFVGQWsyamxwek9nd0hrS2s4TXNjQlIybEhsVjdpU3ZkanlfMjJwOEI3TGxNV1hBU0FaRnZRZ1hMM1lwcXI3TGJadjRPeHA0QXhHRGd1YkQwamxrbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90UUFYeUltVTNWSXRzb3M5SUZ2bWdneVJRanNFeWQzOThXcE9JX3VpZ003ZW1DX2VPQjdPbGNUdWl0ZVRSTFd6Nm1fMXc3WFgtMk83WWtDUUFjMWpYNkE?oc=5",
       "source": "더구루",
       "published": "Tue, 24 Nov 2026 01:57:24 GMT",
       "category": "customer",
@@ -1516,17 +1499,16 @@
       "priority": "C"
     },
     {
-      "title": "양극재 공정 비용 24% 낮춘다…포스코퓨처엠, 소재‧공정 혁신 전략 공개 [인터배터리 2026] - 쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YV3BCajNNX01kdUNmRHJPUXZSZXpZWWt6S284OU5qN29SRDN2VlhTc0ZnaWZ4NzNDc0taQXFUd1dleGpORUNkQ3hRQk1oQ21uVHF4ckE3NjNmRDJLRmxvajl3RQ?oc=5",
-      "source": "쿠키뉴스",
-      "published": "Sun, 22 Nov 2026 05:58:36 GMT",
-      "category": "material",
+      "title": "CATL 수장 \"배터리 혁신에 필요한 'AI 아인슈타인' 찾는다\" - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QT0V5YU4wQjkzQncyUXF1M2ZkcThFaDN6UG1NWXlkcDE5bHN6aXJKUEdnZXFsNnJCdEswZE5QVmZhYm5hMFY4ZktFcnBfNVNOandUT28wc0dMLVg0dVVwdw?oc=5",
+      "source": "더구루",
+      "published": "Fri, 20 Nov 2026 22:55:57 GMT",
+      "category": "customer",
       "categories": [
-        "customer",
-        "material"
+        "customer"
       ],
       "tags": [
-        "POSCO"
+        "CATL"
       ],
       "market": "KR",
       "priority_score": 6,
@@ -1536,30 +1518,13 @@
       "title": "[리포트 브리핑]엘앤에프, '성장 위한 자금조달 가시화' 목표가 110,000원 - 대신증권 - 뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYS04Qll4VXdmT2NKVWQzTWJJbDhDaFBpb0V2M2c3YWRWeEZyT3FlR3VSclpFSEpQMXpvb0R0Vnozb3RiY1lsRWhpcE5GcS1xT3FNeTd4WFNBby1R?oc=5",
       "source": "뉴스핌",
-      "published": "Thu, 19 Nov 2026 23:33:00 GMT",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
         "L&F"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "교보증권 “엘앤에프, 하이니켈·ESS용 양극재 공급 확대…내년 매출 4조2800억 전망” - 팝콘뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QZkQ4ZnBBaVpkXzk2VkVsN2ZOc0VhUXRLVmdlT1NHYktZdUh6UDlwdndHaHZieThOekZoWkhkeUhnZnBIUEJzNklpM3k4OVEwSHotT1c2UUstd3FNY0tRSW5RMi1Kd1poX3B4VExB0gFyQVVfeXFMUHJHOTVMNm9jQmpydm1mUTlLQnJMTjNjQlZtdmJSXzZhaHQwOThORFpNZnNkWXhRMm5pTndaTnZTbC1BMzJZQjk2T09oU0tCakxhZ3pmenhLR0UtQTZQSWFWam9hbmU2dkJIeWZTVEIxZ3h3?oc=5",
-      "source": "팝콘뉴스",
-      "published": "Thu, 19 Nov 2026 23:28:47 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "L&F",
-        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 6,
@@ -1578,22 +1543,6 @@
         "CATL"
       ],
       "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "전기차 충전 판도 흔드는 ‘배터리 교환’…CATL, 니오 아성에 도전장 - ESG경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVWt1NGNROHFGMi1YY2tEZkhCbk50N0dBVDk3cERTNVI0ejd6ZjQ2SGtCb25mY1pHTGVXSkVvMDU5cGF6WDNoT3lkajNfYUdmNXR3Y3hxd0c5c3Y0NUEtZ3M0V05td0sxYUo5cQ?oc=5",
-      "source": "ESG경제",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
@@ -1630,19 +1579,51 @@
       "priority": "C"
     },
     {
-      "title": "포스코퓨처엠, 3Q '깜짝 실적'…배터리·양극재 견인(종합) - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSYmlaNDg5TC1PckhJSWF5RzhVUGQ4TXJMNUhLT1JLM2hFMG1BUWVqODk2MnRZN1NuWUFqNk9ReVhmbUx6LWNGYXJGTEdicTM2NmJ5ZjV0Rk9DM3JHU3hCek9iU0lkVWJnWUFsZUEyRTRRUQ?oc=5",
-      "source": "KB Think",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "category": "customer",
+      "title": "세계 최초 수산화리튬 선물, 상장 첫날 26일 급락했다가 반등 - CNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DTFR0WkktZWNrVW44dWVNcUs3cEhhSmZsZTJMMHd0Zk54WTJRYWQ2akNic1pjbm5LOHVmWGVfQUxVRm5mdXVHd0paYkhMTVpUTlRIZVJiRmFsV0d4ZVZHR0R6N1BCSU1rQXZOa0Nub3hvSFRYR0xv?oc=5",
+      "source": "CNews",
+      "published": "Sat, 28 Nov 2026 02:30:00 GMT",
+      "category": "material",
       "categories": [
-        "customer"
+        "material"
       ],
       "tags": [
-        "POSCO"
+        "Lithium"
       ],
       "market": "KR",
-      "priority_score": 6,
+      "priority_score": 5,
+      "priority": "C"
+    },
+    {
+      "title": "폐배터리에 리튬 이온 채웠더니…새 배터리 성능 99% 회복 - DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUjVDczlGd1VQOGRyOE1FQWFFUjFDbmtzNFk2TGR2SEtlVDY5NTBHa2NKTTFaNDY0ckUwSnJoclpncWw0aFpqTDNSZWFZd0F3Tl9CUw?oc=5",
+      "source": "DongA Science",
+      "published": "Fri, 27 Nov 2026 23:00:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "KR",
+      "priority_score": 5,
+      "priority": "C"
+    },
+    {
+      "title": "파나소닉 에너지 쓴맛 코팅 코인형 리튬전지, 일본 경제산업성 '플러스 안신' 등 국내 5관왕 달성 - https://www.2news.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxLVlMUjV2VWFTVUJiM09QZ2t0aC1WeURfbldDU2Y3OUFEYWNFNno4WmRFSWNkLTVYOThHY3Z5R3l4a3BJdGtsRzNmSFFUZ0Y5cmlNdGR4NXlMdHpWeVMyRXJrUjl0T1Jf?oc=5",
+      "source": "https://www.2news.co.kr/",
+      "published": "Fri, 27 Nov 2026 22:14:59 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "KR",
+      "priority_score": 5,
       "priority": "C"
     },
     {
@@ -1658,40 +1639,6 @@
         "Lithium"
       ],
       "market": "EN",
-      "priority_score": 5,
-      "priority": "C"
-    },
-    {
-      "title": "폐배터리에서 리튬 다시 뽑는다…성일하이텍·새빗켐 뭉칫돈 빨아 들인다 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KMGRuSDhHdFluVUY0SFZmUXpBLTZ0NmVzOUY2MWhTWHlJVTlSMjAyaldpSUQ3QU42WXNsYXYxejlMT0c3WkxualJ2YWhFZVlvQzV4M3c5dVRuQVpvYTcyNUl4QjlYYkpQbzVvNkZmakRGSlnSAXdBVV95cUxQSlQyZWNrT1ZhUEtweU5hQjlJVVhKeWpzeU1SbjdpT0diSXFtandfc0hXZ0VVd29IVUd0T19PYkRoVnZ3YjBQTlBaNU4xT19qazNmUlBhVF9RbmczTTRFREZkbzl4YzZkVWoxYnhDUm5FRFY3VTNjdw?oc=5",
-      "source": "핀포인트뉴스",
-      "published": "Fri, 27 Nov 2026 05:29:03 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "KR",
-      "priority_score": 5,
-      "priority": "C"
-    },
-    {
-      "title": "고려아연은 미국에 10조원, 포스코는 호주에 1조원…핵심광물 확보 경쟁 불붙었다 - 세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpbkNZYm1OUkE3c1BpRk1pS2dNZlVHZ1J5M0ZybGdGcXBvcWFaM2psUWpBd3FHdEdUbWFHcEJ1ZzdCaW1OV1VTWURzV0ZOY2JCMDA4Qjh1WWg?oc=5",
-      "source": "세계일보",
-      "published": "Fri, 27 Nov 2026 05:15:18 GMT",
-      "category": "material",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "Critical Minerals"
-      ],
-      "market": "KR",
       "priority_score": 5,
       "priority": "C"
     },
@@ -1712,16 +1659,16 @@
       "priority": "C"
     },
     {
-      "title": "매출 36%가 미국향인데…트럼프 25% 품목관세 직격탄 우려 - 블로터",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfUnRxSWFodnBfUEI5N1FLRHE1dVNOdXk2cmNIYnBsbFhBSW5jajRJRGVmUWpnN3E3bVo4ZFIta25jUWFMcV8xcHJ0TjRvQXIxSjdxaFBpY1lqUHBlT1J2YlBScEZEbDVU0gFsQVVfeXFMTVVTcHhvd0c3RkZHTjh1U1FpWWdJODN2ZUVPVExYbmcxSEFIUTVWZFlWRGR5VGdfZlJkNnZudmIya1FXSTJjcXlzR09vREt2aTVnT3JyRDllWjY1ZjViODN6X2xRNDUzckttVEdU?oc=5",
-      "source": "블로터",
-      "published": "Fri, 27 Nov 2026 00:44:44 GMT",
-      "category": "customer",
+      "title": "코레일 광주역, 리튬배터리 화재 대비 예방 활동 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81NXRIVzB6VmlRQlZUVkYwRU02QTRFS3dOcGFERjN0WmVSeFhMOUNPN3ViSkdFdEJlNzlNa1AxSmpoTk80M0xyNmlCYTBpSFRrV1FDR3JLdFdibW04WkxxXw?oc=5",
+      "source": "아시아경제",
+      "published": "Thu, 26 Nov 2026 09:26:31 GMT",
+      "category": "material",
       "categories": [
-        "customer"
+        "material"
       ],
       "tags": [
-        "Policy"
+        "Lithium"
       ],
       "market": "KR",
       "priority_score": 5,
