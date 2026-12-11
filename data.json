@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10 22:38 UTC",
+  "updated_at": "2026-12-11 15:02 UTC",
   "articles": [
     {
-      "title": "[배터리 ESS 빌드업] [LG에너지솔루션] CATL 안방서 각형 LFP 승부수…공급망 다변화 '틈새 공략' - 딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTbHhGa1diUzVXWWtpcnlXM2ZydWRBdE96YTBoN3lZX1AxcmdOOXd4QjI4MDlaM1B5ZlZxNkh1SmI5VVNIZTVwNHRTN0Z4azg?oc=5",
-      "source": "딜사이트",
-      "published": "Tue, 08 Dec 2026 23:08:06 GMT",
-      "category": "customer",
+      "title": "[배터리 ESS 빌드업][LG에너지솔루션] CATL 안방서 각형 LFP 승부수…공급망 다변화 '틈새 공략' - Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTi0tY21zaDJrazV2MXc0NkZFTVkwRjBjVDQ2OU5BUTkwR05jdFBtNm1pWVd5ZXZsV3A0VmtmcmlfOW1wd0E2VHJmS0RIcl9qRXh2LXdSdGhLdzR1aS1Odkl6a1pxdzhfMXZlMWNocHdJdVItbE1nREoySG1NdHR0b2oxNElOVjdTVWJZWi1uTQ?oc=5",
+      "source": "Naver Blog",
+      "published": "Wed, 09 Dec 2026 00:19:00 GMT",
+      "category": "material",
       "categories": [
         "customer",
         "material"
@@ -41,24 +41,6 @@
       "priority": "A"
     },
     {
-      "title": "삼성SDI·SK온, 헝가리 정부 규제 강화에도 \"공장 이전 계획 없다\" 선그어 - 더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91V3YxcWRZaFlzTFUwaGljb0lRVGFqNTg0d0VYdjhZNkJmbGdDR0VDRXNOTzZFejhaVURkdHgyMEtENEhSa1RoNzQ3cnZOTm4zQzgzV0tvUE1qUWNKN0RQamhkTQ?oc=5",
-      "source": "더구루",
-      "published": "Thu, 10 Dec 2026 07:31:36 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Samsung SDI",
-        "SK On",
-        "Policy"
-      ],
-      "market": "KR",
-      "priority_score": 15,
-      "priority": "A"
-    },
-    {
       "title": "효성중공업·삼성SDI·엘앤에프·HD현대일렉트릭 동반 상승…전력·배터리주 들썩 - CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pQ0kxZHpJMU9OM2pxbmx6MFcyRF9aTEhDbDVyWjE1aXpkOFVILWdlSXlYRGJFSWE4allPLWFGOV9iTGJ4eE9tVjVJbzF0VnJuYXVwZFo3ckcyLVZXRVoteWlIb2x2eGN4?oc=5",
       "source": "CBC뉴스",
@@ -73,7 +55,7 @@
         "Investment"
       ],
       "market": "KR",
-      "priority_score": 15,
+      "priority_score": 14,
       "priority": "A"
     },
     {
@@ -92,24 +74,61 @@
         "Supply / Order"
       ],
       "market": "KR",
-      "priority_score": 15,
+      "priority_score": 14,
       "priority": "A"
     },
     {
-      "title": "르노 LFP 39GWh 생산하는 LG엔솔 폴란드 공장 멈췄다…유럽 전기차 공급망 촉각 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzRjWlNsTE5jWm1BU2h6Tkwya0lnT1hjdlZBOEhMUTItY1c0QXcyalZ4YW5wR19CZ0dTUmFEanFYSjBtVHY4TTFldXNLYl8tQkpzd01JbjNVZHJnYmFWSGxRQ2lJRVZVSkhjelNHRWhlbWpLWmZSbUJKNkEya3RjTQ?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "Mon, 07 Dec 2026 09:22:21 GMT",
-      "category": "material",
+      "title": "CATL inaugurates 6.9 GWh battery plant in Indonesia, confirms LFP cell production for ESS - ESS News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbkJXQVlxVkV5V0ctaFAtSmE0eXE1MEJxRjZ3bC16bk9hRWVxNU9oOEM4T2k3S0d6ZFdramZYUHNpaEh6NlF0cTBtMVdqM2sxb0JHN1R5ZEFXX3dUT01Od2VKeG5EcGIxRHhncVRMS2ZNZkMtM1dVdXZST25iNmtaQkI4X0o1dnNYWl9SQzdxT1YzZWJabFk5V3dQMGpWeE52TGZ6SmNFRFF3Y2ZuT2xLNHNhcGlsVjVNU0F2aDBGcldud3M?oc=5",
+      "source": "ESS News",
+      "published": "Fri, 11 Dec 2026 12:39:08 GMT",
+      "category": "customer",
       "categories": [
+        "customer",
         "material"
       ],
       "tags": [
+        "CATL",
+        "LFP"
+      ],
+      "market": "EN",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "삼성SDI·SK온 \"헝가리 공장 이전 없다\" - 중소기업신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qQjd5RWNZVWdEUm5velpKY1BfRmZTZ0hBU2RQTkZDYmFINDdMRkFWejZ1NVk2QV9zdUVUNURlNkV4eGhRa2Y3b2dlQkRtdE9NMHZFLXlIYXo2SmFKbHptdUtkZVcxTzBUUS1OSw?oc=5",
+      "source": "중소기업신문",
+      "published": "Fri, 11 Dec 2026 03:57:51 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI",
+        "SK On"
+      ],
+      "market": "KR",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "경쟁 너머 핵심 공급사로…엘앤에프, 하이니켈·LFP 투트랙 가속 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rc2tMOVpNQmFNMUZYUk1XUEZWaTR6bGNCdXUzYTNMMWQzZG5Dbm5ZX0RBUXF3dUw5bXp2d2xUMkZkdnNtb0puRzMxNzFYSW1xMm9qSEFXNE9BUlFNdVdUQ0M4MWs?oc=5",
+      "source": "디지털데일리",
+      "published": "Thu, 10 Dec 2026 22:58:11 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "L&F",
         "LFP",
         "Supply / Order"
       ],
       "market": "KR",
-      "priority_score": 15,
+      "priority_score": 13,
       "priority": "A"
     },
     {
@@ -133,24 +152,6 @@
       "priority": "A"
     },
     {
-      "title": "에코프로비엠, 헝가리 공장 통합환경허가 변경 승인…NCA·NCM 투트랙 가동 - 더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LcUhNUVpuSUQ0V1dxU0N6ZFNWZnV1dkFVMjVmZllqSDZHdTZIbGRzWUxEckZtbUY5d0I4T0ZsS01RenFNWEtleHJtOWdDNUExMy1nVklhMFlSWXZESlRIZkVTTQ?oc=5",
-      "source": "더구루",
-      "published": "Mon, 07 Dec 2026 23:41:11 GMT",
-      "category": "material",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "EcoPro",
-        "NCM"
-      ],
-      "market": "KR",
-      "priority_score": 12,
-      "priority": "A"
-    },
-    {
       "title": "LG엔솔 '오창'·SK온 '서산'…내년 LFP 배터리 국내 생산 원년 - 뉴스1",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44NFJiZ1pQaDZHZUtpLXo3TlFNU3BDSFlQMi1FQk9UeVROZkZlNXhNdkNvbGxzN3FoN1RiZDNBSHhhMG5RVGtaX3FfYS1VVTZlakpDQl9hOWJnWXhSNmVjejBsajg?oc=5",
       "source": "뉴스1",
@@ -167,26 +168,6 @@
       "market": "KR",
       "priority_score": 12,
       "priority": "A"
-    },
-    {
-      "title": "엘앤에프, 전환사채 1515억원 발행…NCM·LFP 생산 확대 자금 확보 - 한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oSlBnTjlTbHp3dHktdWVTaGVqUzNsQVkwR3gxZmFKTkQ3d2hXS2hDc0JQVHUxQjhFTkQwRTdGNHNib0pZZGo5dXdGUlZHSVkzM084REp0dHkyNmZHbmxkcFpVVTNTR2RrS1R30gFvQVVfeXFMT1ZZUDRLMnFHUWg3eWxLWF9MNDFSODVNLVNUMUlTQkFGd1hOMDdQZklsNWhjTU8tWTdjSGdCNGRlTHhPT3VhUkpiV0dwQkpyQXBGVFl1OVY0cEpiQm12RmdwaWw2ZjNnRFJUWV9INmcw?oc=5",
-      "source": "한스경제",
-      "published": "Thu, 19 Nov 2026 08:22:09 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "NCM",
-        "Investment"
-      ],
-      "market": "KR",
-      "priority_score": 18,
-      "priority": "B"
     },
     {
       "title": "엘앤에프, 1515억 원 규모 전환사채 발행… NCM·LFP 사업 확대 재원 선제 확보 - https://www.koreasprint.com/",
@@ -383,32 +364,38 @@
       "priority": "B"
     },
     {
-      "title": "LG에너지솔루션 복구 이후 번진 보안 재점검…오창 모공장 제어 모델 시험대 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnprRGJXUks1blNtYUtIdTFRYWRXMnFVS0Q4VGdkNTVwaWJ5Njl6YnNVa2V1TG9vLXdBMGZFN19WN05CcjUyVnljWHJXanM4UW1IeFp4R0FBaUdOazZNOHluMml1T0laSzBDMkticG94NHUwZkE1cW5oU0s0YzZ2Y0pR?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "Thu, 10 Dec 2026 21:12:48 GMT",
+      "title": "중국 CATL, 나트륨이온 배터리 첫 출하…리튬 중심 시장에 도전장 - 인터내셔널포커스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SaEpTWGFWZGxhZlVwTkpJR2FHRkRha2NzRGZKZGJVMHJTdC1BSGJmOGFHUnpNV1hwVk00WGJDZXgxY3M0UWRLRHVnSEZRTWJqY3pfakpB?oc=5",
+      "source": "인터내셔널포커스",
+      "published": "Fri, 11 Dec 2026 11:42:11 GMT",
       "category": "customer",
       "categories": [
-        "customer"
+        "customer",
+        "material"
       ],
       "tags": [
-        "LG"
+        "CATL",
+        "Lithium",
+        "Market"
       ],
       "market": "KR",
       "priority_score": 11,
       "priority": "B"
     },
     {
-      "title": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략 - 폴리뉴스 Polinews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdkZGRXVJd3Bva2lWRy1VeVpGZzloeE5iLV8tbmR1Q2F4dHNfZV85S3VLVjRWcDFWWXdMOW1ZTzlGMXRoaWpDYjRoYzFkQWhLMzlkeWxBbnpkQkVnME1oV3kzY0FoWlVKMmZ3Qy13?oc=5",
-      "source": "폴리뉴스 Polinews",
-      "published": "Thu, 10 Dec 2026 04:45:03 GMT",
-      "category": "customer",
+      "title": "포스코는 니켈·LG엔솔은 리튬…캐나다 핵심광물 공급망 진입 [비즈360] - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GWWVSbGFrVjlicTZ5ckhfc2swZ2NWOERUN01aZkdZa2k0NDkwT1lySnFsaklZNE1BTFZOY2pDM0hTR3FwQXNPZWhKSWxXd2JPTVZlT2d3?oc=5",
+      "source": "헤럴드경제",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "category": "material",
       "categories": [
-        "customer"
+        "customer",
+        "material"
       ],
       "tags": [
         "POSCO",
+        "Lithium",
+        "Critical Minerals",
         "Supply / Order"
       ],
       "market": "KR",
@@ -469,10 +456,10 @@
       "priority": "B"
     },
     {
-      "title": "[단독] 에코프로비엠 헝가리, NCM 양극재 연 4만t 생산 허용…월 1회 배출 측정 붙었다 - https://www.the-today.com/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QbEp1bm4zTjB5eDFxZC1wd1RjdXVJWTlhTHl6NmVIMDRrYVB2ZFFWbDRzejhkeDBVZEdvUmt2M1RWOUgteUxqYldLdF85RzVNd1dIWG13STdyQWlLYzZXRUo3dURhTzh0N25v?oc=5",
-      "source": "https://www.the-today.com/",
-      "published": "Mon, 07 Dec 2026 20:54:39 GMT",
+      "title": "에코프로비엠, 헝가리 공장 통합환경허가 변경 승인…NCA·NCM 투트랙 가동 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LcUhNUVpuSUQ0V1dxU0N6ZFNWZnV1dkFVMjVmZllqSDZHdTZIbGRzWUxEckZtbUY5d0I4T0ZsS01RenFNWEtleHJtOWdDNUExMy1nVklhMFlSWXZESlRIZkVTTQ?oc=5",
+      "source": "더구루",
+      "published": "Mon, 07 Dec 2026 23:41:11 GMT",
       "category": "material",
       "categories": [
         "customer",
@@ -487,18 +474,18 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프 7만원 회복…LFP 양극재 계약 이행에 관심 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ORld0ZTcwUk5NaUEydDE5LTlrVXBtMkR2Qzd5Q0RKRHE4YzlNSG5oOXZnd3VSaVNEaS1yeFZ2dUZmLTZhcFFYRmQ5R2Vwa1ZIRmlRbkNYcVJsU0V5b0h5MzFac2lHSTlSZVYzVmo2VEpSZ9IBckFVX3lxTE1ORld0ZTcwUk5NaUEydDE5LTlrVXBtMkR2Qzd5Q0RKRHE4YzlNSG5oOXZnd3VSaVNEaS1yeFZ2dUZmLTZhcFFYRmQ5R2Vwa1ZIRmlRbkNYcVJsU0V5b0h5MzFac2lHSTlSZVYzVmo2VEpSZw?oc=5",
-      "source": "잡포스트",
-      "published": "Mon, 07 Dec 2026 05:40:13 GMT",
-      "category": "customer",
+      "title": "[단독] 에코프로비엠 헝가리, NCM 양극재 연 4만t 생산 허용…월 1회 배출 측정 붙었다 - https://www.the-today.com/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QbEp1bm4zTjB5eDFxZC1wd1RjdXVJWTlhTHl6NmVIMDRrYVB2ZFFWbDRzejhkeDBVZEdvUmt2M1RWOUgteUxqYldLdF85RzVNd1dIWG13STdyQWlLYzZXRUo3dURhTzh0N25v?oc=5",
+      "source": "https://www.the-today.com/",
+      "published": "Mon, 07 Dec 2026 20:54:39 GMT",
+      "category": "material",
       "categories": [
         "customer",
         "material"
       ],
       "tags": [
-        "L&F",
-        "LFP"
+        "EcoPro",
+        "NCM"
       ],
       "market": "KR",
       "priority_score": 11,
@@ -562,50 +549,16 @@
       "priority": "B"
     },
     {
-      "title": "에코프로비엠, LFP 본격 참전…수주 속도·캐파 확대 관건 - 지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xbnFTRldHcVJmZDRHMGFGaDU5Qmx6bFlSQnhUdU5GODlpNHNYeEdGN1NOakVXOU9Da21LLUQwcHlzV3VzY25BNF9ua2VZNTBVYXlOelZn?oc=5",
-      "source": "지디넷코리아",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "title": "에코프로 그룹주 동반 하락…에코프로·에코프로비엠 3%대 약세, 반등 변수는? - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82djZCYllHTGF5eXZfS2d3T21BV1N2TGFISnZmbEZnb3hqVUxiNFhNYk1DRzBPbkRpNjhEa3FQY0tsdFUzdUgxeG1wenJOc0dqci1PU2lOOG5Mb0RVdTBXNjZRUDNvc0g1?oc=5",
+      "source": "CBC뉴스",
+      "published": "Fri, 11 Dec 2026 02:35:19 GMT",
       "category": "customer",
       "categories": [
-        "customer",
-        "material"
+        "customer"
       ],
       "tags": [
         "EcoPro",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 11,
-      "priority": "B"
-    },
-    {
-      "title": "삼성SDI, 배터리 불량 ‘가상 공장’서 잡는다 - 서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14eEd4czh3Q0Jnc3NkSWtjV05wNGl2cWlTUElCbUtGYlkwWTVsMHNhZGpkX2lKWGNtaWp0REh3SGhadkNjR2xoWk9GUnhfcFh1anfSAVNBVV95cUxOcWpZbVY2Um1fUFBBbjhKeHc3UTRsTUlBYUNCR2pqMDJGSTlSb0hrYnRBdGxhTDhkQndqYWJfcTNCVFNDZFhXX0JRai1VSXBIc2hzaw?oc=5",
-      "source": "서울경제",
-      "published": "Thu, 10 Dec 2026 06:55:04 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Samsung SDI"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "인도네시아 세 번째 전기차 배터리 공장 가동…중국 등서 6억7000만달러 초기투자 - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZTEtCLTg0MHhSYkJlQ3FBX3JqRDRtVE9JOTRaSHBSN2xlQkNHZzJmUzJxRzltUGpSUTMxUWZiUGhMcFhyNm5UaVhwZFR2Vm5WTW9LcXU0OFo4dw?oc=5",
-      "source": "파이낸셜뉴스",
-      "published": "Thu, 10 Dec 2026 02:32:33 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
         "Investment"
       ],
       "market": "KR",
@@ -613,32 +566,18 @@
       "priority": "B"
     },
     {
-      "title": "시높시스, 삼성SDI와 MOU… “배터리 설비·공정, 생산 전 가상 검증” - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmh4SjdBSU81ZE9scjByUlNEblB6RmJHMmkyLWFieExvNzhMN3ZmUmZaSGpaUnR3TVhOd0Q0V2xOQ09LU2VtSXhXemU5ZjY4cVhDZURkMk5ZSU5WSXl2eXAyMWt0a1Bqb1ZWci1rMTA0SWlrcmFsMktLREVrLVdFN2pn0gGWAUFVX3lxTFBJdHRScTc2LU4yM3ZCUXlPX252U01KWEl3SlJUaXM3cVMwTWt0dU9BZzlWTkpObGtzdDB2ZjgtLTRxVzJVajFiRkhPZGU5emtCLW1KM2E5djlQb0IxNWlqOXN2S3F4dVJWc004Y3I0Q21KTGtLSHJqNEZQZ0ZKRFJ1Q1pYRzd4QVplUG5QTTdYS3FHbEdIQQ?oc=5",
-      "source": "Chosunbiz",
-      "published": "Thu, 10 Dec 2026 00:52:00 GMT",
-      "category": "customer",
+      "title": "포스코퓨처엠, 배터리 소재 공급망 재편···중국 의존 낮추고 북미 공략 - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xdkZGRXVJd3Bva2lWRy1VeVpGZzloeE5iLV8tbmR1Q2F4dHNfZV85S3VLVjRWcDFWWXdMOW1ZTzlGMXRoaWpDYjRoYzFkQWhLMzlkeWxBbnpkQkVnME1oV3kzY0FoWlVKMmZ3Qy13?oc=5",
+      "source": "폴리뉴스 Polinews",
+      "published": "Thu, 10 Dec 2026 04:45:03 GMT",
+      "category": "material",
       "categories": [
-        "customer"
+        "customer",
+        "material"
       ],
       "tags": [
-        "Samsung SDI"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "LG에너지솔루션, 해킹 충격 벗어나나…글로벌 배터리 공장 13곳 정상 가동 - 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UR0pQUTAtVlFvdHJCQkwySXpLeWlyT1NxWUwwTzRYWmE1SXJ4U3plSXhFRUc0WW9Xa3paZkplVjdhVTlwQVZjYjl4Mk1tcFUtbHNoMzNOR0o4dk5McmdRWTJ2ejNyQQ?oc=5",
-      "source": "제민일보",
-      "published": "Tue, 08 Dec 2026 00:50:07 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
+        "POSCO",
+        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 10,
@@ -663,40 +602,6 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프, 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설까 - CEO스코어데일리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YWllX0h5eDl2NmJCdE8yWWdtLUpXRUFGcm1TRUFqanRrcWVpUkJKY19SSVdVbDVYMTVUMjRKNWlhdDJiVWp6aGRTZFYzTWsxYXAtMENtanFsOGg2ZUFab0JvQTIybFU3?oc=5",
-      "source": "CEO스코어데일리",
-      "published": "Fri, 04 Dec 2026 08:22:14 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "L&F",
-        "Investment"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "L&F tackles out-of-the-money CB - International Financing Review",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HdkEzWU5yTHFZSjg4RXpqQ1d5WEpKdjF4aHo0TjBtbmFmNXZxdHRXemNjdUhrZzF3THBVbk5UdzUxWlVYakVJeUZPVzdBQlpoeUlUVXktWk05ZFgwMkdaVUxvRXV3UkVzd2ZFMkF1N3dnc1VJaF9z?oc=5",
-      "source": "International Financing Review",
-      "published": "Fri, 04 Dec 2026 04:09:30 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "L&F",
-        "Investment"
-      ],
-      "market": "EN",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
       "title": "[CEO 신년사 검증 ④엘앤에프] 허제홍 대표, LFP 양산 약속 지켰다…1116억 흑자, 재고평가 환입 빼면 95억 적자 - 뉴스워커 인사이트",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sTlVvZTFWQ0E5VEI5MWdCeklUTmRybXk4NWlPMVNndDR3LXZZbDdaQ3NkWnhJQUk5Y1hVMUNwLVFVMFAybTROX3pfb0FRMUVsM05LcjdxRHRQbUJOZ0R3NS1RY1kxbXNqaTJHbF9DY2FZYnBp?oc=5",
       "source": "뉴스워커 인사이트",
@@ -715,45 +620,10 @@
       "priority": "B"
     },
     {
-      "title": "[리포트 브리핑]엘앤에프, 'LFP 양극재 공급확대, 46 파이향 성장 기대' 목표가 130,000원 - 상상인증권 - 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hYXNVVkZEN0RXb0VacUdNMEJrSVpWVVE4RGctOHBlcHdmbk5oZHBoVTRRbWpoY3NjWnc4N1Vjd0V4anJtaXU0UGJMWV9TTzFuR3VMcXZIVlZ1aEM5?oc=5",
-      "source": "뉴스핌",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "SK온 전기차 세액공제에 배터리 국내 생산 요건 주시, 이용욱 서산 3공장 재가동 저울질 - 비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZGo0MTJxR2pVWlhuYkNIc05JV3AxV0Z0TVhIeERZazhIUUJNbXBqdnBKVHNHSDVyS0VmNkZJalpadG13TFB3bEZnMWJXeXhlbzFfQkJhbnFYZHhiaXVxWkY0MVJXUFYxZDhNVEp4Ujdlc1U?oc=5",
-      "source": "비즈니스포스트",
-      "published": "Fri, 27 Nov 2026 06:14:55 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "SK On"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "CATL Battery Enables AutoFlight eVTOL Debut at Airshow China - Battery Technology",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXNfUkh0UXBHS18zNGVGakNMMi0ySThCYkVGaE1mSFVEMmt6RDZESkc0a0tlNFFyNkhVNnZyRVNWTUl4ektya3ljX3pzREJOb2otYW1aeU5wOXRHMzhRQ0FvbFA2c2ZTanJXZUxPa1VBZ0NmWkdGN0dMSWJyNE9Sb3l2ZW5hVmdfRzY2RExxTGVYNWVBZDgwWndMNEZURDR5RjlTQkdMMEtsNjUyZWUwTEhDVU4?oc=5",
-      "source": "Battery Technology",
-      "published": "Thu, 10 Dec 2026 21:11:31 GMT",
+      "title": "국내 완성차업계, 中 CATL 배터리 장착 확대…\"가성비 넘어 실리 택했다\" - SR타임스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94X01rTV80MzlEWlotalRxemZnX3F6dDJBMGtzTHVwelljQTR1RHFEWS1nLUMyM3hYSklncHhtczhSWWJoa25GQ2JLR0phSEpxQm10MVhydTlnUEJOcUhib3VhbDVoUjZB?oc=5",
+      "source": "SR타임스",
+      "published": "Fri, 11 Dec 2026 08:24:26 GMT",
       "category": "customer",
       "categories": [
         "customer"
@@ -761,7 +631,126 @@
       "tags": [
         "CATL"
       ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "Qair, CATL sign contracts for 200MW/800MWh Polish battery projects - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHd0eXZMNUdBTC1jLW1GVUVwNm50NFRQUjEwVU8wUElXdDlGcS1qWExtNUEwME8tNnFENzVlUFhaV2RWaXBrcER6Mld6clhYTmRxRVRxbGdDVHVReGptbnZyQjBwTXQwZ1BWOXNlZm94TTR6VEtRU1V1d2h6Nk5tcC13?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 08:20:51 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL",
+        "Supply / Order"
+      ],
       "market": "EN",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "CATL(300750 SZ), 나트륨이온 ESS 양산…시범사업에 첫 물량 납품 - 알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNkxuRUU0aXNCWlRwWDdxTjY4UjhTRGd1WEdubzU0MzUyMmctd2Fsc09LNVYzVjAwNHNPTklKeVBVei11dC1leGFKa2kzR1VsVm01X2dMa1Q3b2swcnF2VlBYQ2ducFJTRnNnbi13?oc=5",
+      "source": "알파경제",
+      "published": "Fri, 11 Dec 2026 07:28:57 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "중국外 전기차 배터리 시장서 LG엔솔-CATL '박빙 경쟁' 계속 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ISGhwdXJrWHpoZ1paczlHb1kwdFBBVnBxYnpXdHpqYWhHNGlLdW5zMFlRbjl1WXo0RUdZQ2tpYVlQeWV6UUZIM2IxU25LMklm?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Fri, 11 Dec 2026 07:10:48 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL",
+        "Market"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets - Energy-Storage.News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHRaQklNN2JPNC1mRWF1TmdUWUx0MjFfbDZialFXYWYyMnhqNHZjbURxOWVpVG9rOVlldVBxOWhOVWtfbUFlemZmeVVfOFZLMTNHMExNa1ZqcFNmWWJyZktxYVNRN2FKb3ZSMVZ2YmNYWU04MHY0X2hESEVZWEdUc08wOUpVTHoyRmkxblNLa1BvNWNnMmNoalVmbmE3WDc2N1lySGlvZU5RMGMyX2dnd0Z3?oc=5",
+      "source": "Energy-Storage.News",
+      "published": "Fri, 11 Dec 2026 06:50:34 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL",
+        "Market"
+      ],
+      "market": "EN",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수…포항 배터리 공급망 탄력 - 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMT21fLU9fdHM0amVZa2VwcHhYVFFZcVh3aENnbVVGQThVOVM0Q0paMEx3Q0RaMTRUYS1PQXZhSDJOVXZXbUJYNEJYaWlDdThTMW81ZVhxaWtCUQ?oc=5",
+      "source": "경북매일",
+      "published": "Fri, 11 Dec 2026 03:39:00 GMT",
+      "category": "material",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "POSCO",
+        "Lithium",
+        "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "중국 CATL '나트륨 배터리' ESS 첫 출하해 현장 설치, \"납품 단계로 발전\" 평가 - 비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GendVZ0M0OE41bU1lOXFBcnA2WFhpTG9Ia3NXYl9iTmlTckpMTVpvMU01QnFhSjdtNzNJckdlUUJkTkhVTmprbTZubFR5RTRQbF9taEpFZ2NVZExwcFF0MEVfbkdma0dtS2RtX21yNGRlMGs?oc=5",
+      "source": "비즈니스포스트",
+      "published": "Fri, 11 Dec 2026 03:26:40 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "핵심광물 中 의존도 낮추려는 정부… 기업은 원가 상승·투자 손실 우려 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ3pEZlROZVhIQkxhUWlLX185VUVycDVDbEdLZWQ4bThKNTI5UXpyNHB5Z2ZLdHphY3FkdjRVYUpZeWI3ZXRqalVDYlluNXZHT1hOR0ZTNTl1d3puVkpLR1JmbzlOUG5JbGRYTzhCWU9TZFBWd19FQjg1UV94MzNrNFZXMS3SAZgBQVVfeXFMTkpySzhWSlZBVUZTeEpEQi1VNlZHbGdfbEN1dE5VbU5jRlNNNVNBQjVXcllMc21vTjlqMzk5RnBrek1fQ2dFUlpTOTl1S0JkT1BkQkdaeWJCVWNLQ2xTQ3A1R3hQN0hPRy1RRnBkQ05NZGpYVGhFaVNCZVNwcGtWc2FWYjBuVHhway0xc1JkblFyUTVvUndUWXE?oc=5",
+      "source": "Chosunbiz",
+      "published": "Fri, 11 Dec 2026 01:36:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Critical Minerals",
+        "Investment"
+      ],
+      "market": "KR",
       "priority_score": 9,
       "priority": "B"
     },
@@ -782,132 +771,32 @@
       "priority": "B"
     },
     {
-      "title": "엘앤에프, 8만원대 올라…북미 ESS용 양극재 공급 확대 추진 - 잡포스트",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2ajNra2J5ZmpCY3lIbDROMHZzWWdWUDRsYm1OWFhzSXFYWWc5MWdfRlh6VTZtSV9HNmsxb3VNRmxEcTdZMW9mU3RkdFlUUHVJVUdkeTd6UmJ6dUI0N3BUWHMtRl9ENXhMeFRQZ01n0gFyQVVfeXFMTU1Lcmx3OE8wcXp0ME5icXFPTmNIdjJHOERrX0JXeDZuUllSdl9PWlNxVjEyX1JIUndDM0g5d3VacERIWFJoWnV6VmpfYlNmYUtfR2JhZVozMmNSZHlJdl9BVUpkdlZwQXVrNjFFM1kzTk13?oc=5",
-      "source": "잡포스트",
-      "published": "Thu, 10 Dec 2026 05:21:09 GMT",
+      "title": "삼성SDI, 배터리 불량 ‘가상 공장’서 잡는다 - 서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14eEd4czh3Q0Jnc3NkSWtjV05wNGl2cWlTUElCbUtGYlkwWTVsMHNhZGpkX2lKWGNtaWp0REh3SGhadkNjR2xoWk9GUnhfcFh1anfSAVNBVV95cUxOcWpZbVY2Um1fUFBBbjhKeHc3UTRsTUlBYUNCR2pqMDJGSTlSb0hrYnRBdGxhTDhkQndqYWJfcTNCVFNDZFhXX0JRai1VSXBIc2hzaw?oc=5",
+      "source": "서울경제",
+      "published": "Thu, 10 Dec 2026 06:55:04 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "L&F",
-        "Supply / Order"
+        "Samsung SDI"
       ],
       "market": "KR",
       "priority_score": 9,
       "priority": "B"
     },
     {
-      "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products - CnEVPost",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWE5OFJJMUp0bHhsUDVFOXlTS0dDblgtTTFGd2U2dHc3dFZfZEwwOTZlWnVYdWxJbTJjQkpQUEpJRTctTjlxMXk3aVVTRVZncGJjY0l3NThfMlIwQTRYRGNqbVdqMlhrbllCbTFNdF9hVTlPUkVNNHhfeXhsSjlxZG12TDM3aHBKTlRua251Zk5Maks3R0E?oc=5",
-      "source": "CnEVPost",
-      "published": "Thu, 10 Dec 2026 05:06:00 GMT",
+      "title": "시높시스, 삼성SDI와 MOU… “배터리 설비·공정, 생산 전 가상 검증” - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmh4SjdBSU81ZE9scjByUlNEblB6RmJHMmkyLWFieExvNzhMN3ZmUmZaSGpaUnR3TVhOd0Q0V2xOQ09LU2VtSXhXemU5ZjY4cVhDZURkMk5ZSU5WSXl2eXAyMWt0a1Bqb1ZWci1rMTA0SWlrcmFsMktLREVrLVdFN2pn0gGWAUFVX3lxTFBJdHRScTc2LU4yM3ZCUXlPX252U01KWEl3SlJUaXM3cVMwTWt0dU9BZzlWTkpObGtzdDB2ZjgtLTRxVzJVajFiRkhPZGU5emtCLW1KM2E5djlQb0IxNWlqOXN2S3F4dVJWc004Y3I0Q21KTGtLSHJqNEZQZ0ZKRFJ1Q1pYRzd4QVplUG5QTTdYS3FHbEdIQQ?oc=5",
+      "source": "Chosunbiz",
+      "published": "Thu, 10 Dec 2026 00:52:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "CATL"
-      ],
-      "market": "EN",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "KGM 렉스턴 PHEV, 中 체리 기술·CATL 배터리 써도 ‘한국차’…개발자 10문 10답 - 아시아타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjVldyU2VLekhGM1Z0ODBIY2R1VHpLMWZ0Y0xCc2hIeDBYNHBsX2pBc3dHVHF0NXd0OTRiMWwyYndRUUhLZjRCWjJFMGFwTGY2NVk3RVFpTVcwUDFNcEE?oc=5",
-      "source": "아시아타임즈",
-      "published": "Thu, 10 Dec 2026 00:08:55 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "[Q&A] 렉스턴 PHEV 배터리는 CATL…‘택갈이’ 의혹에 답하다 - 전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySHFfRWJEZVpoaE8yV1ZubHhqek02NE1Ja1hYVFpvcGNUaUtGNmVrWExzMlYxSE9QT1pGSlduZVZKemJoa1ZwOGhFSXhuSi1KdkQ2Z21CWFliOG5LM3VzTnpLYVQtNTMxQmtmdNIBcEFVX3lxTE5uXzQ0MkVvbW5VbzdMckR4dGQ2MjFMXzlQVEpDUy1seVd0YU9mYVhKOHo5MEtYQXlrTkVkRi02U1B0ekFSYUIxYWtCUXItVUNQV0lCN0h1cFhMMHRXS1kzVUV4WkJiMWM1TmtUMkdrbUc?oc=5",
-      "source": "전기신문",
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "LG엔솔 공장 15곳 멈춰 세운 사이버 공격…\"완성차 공급망도 비상?\" - 지피코리아",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GcVBHQVNJQzNiMkpPZFpDbThEenhJbTlCR1hHNTZLbGVrelc4S1BmQUdJZFJ5Xy1WWWxIZ2lHZmxlbWJmUU8wM1ZOc2NmeG4ta0hxc1BjZDE4T21lajhGSExBNjBjQ2YtMnc?oc=5",
-      "source": "지피코리아",
-      "published": "Wed, 09 Dec 2026 12:43:16 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각 - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ET1AxVWhCNktPMFBJNGNrbkVmWkprZ3VnOE5kUHVCbWtoRmFwZGU2MjB5NnYtSTg1SENvem5NYjlvOUdHRk5ld3huWTVlOFZVMWw1VGNHTTgtdjRqVFdXUnBlWDBhLWhvOGRYdHcwRXJTVTYwVjRz0gF3QVVfeXFMTkRPUDFVaEI2S08wUEk0Y2tuRWZaSmtndWc4TmRQdUJta2hGYXBkZTYyMHk2di1JODVIQ296bk1iOW85R0dGTmV3eG5ZNWU4VlUxbDVUY0dNOC12NGpUV1dScGVYMGEtaG84ZFh0dzBFclNVNjBWNHM?oc=5",
-      "source": "핀포인트뉴스",
-      "published": "Wed, 09 Dec 2026 01:44:05 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "Lithium"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "Lithium salt cathode aims to fill gap between nickel-cobalt and LFP batteries - Electric & Hybrid Vehicle Technology International",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdk1fWTdMdzNZcEdyQzNhNklpcHlZR3A0MUMwMTNKc05CcXdERERjMjFWdVdkc3lXNlVrU1dTeTR2V3FtcHB4RjZiakV5dlRhYmo2NUlQRTE3RkVwTll5V1g3djNzWkxQNi05bTNITXZmWVFsOGJzM05DLTlqMFA3US1UeWVBdkRIRkE5UlJQcGRmYUtsUGhTQlN4aTlQWjF6UWhkbUlhTm1QcXZzRlZYT0hGVWtrS21jY1FVLTJGQmt2WWVXNWplWUZIM1pmVEdi?oc=5",
-      "source": "Electric & Hybrid Vehicle Technology International",
-      "published": "Tue, 08 Dec 2026 15:29:52 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "LFP",
-        "Lithium"
-      ],
-      "market": "EN",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "[중국차 해외 생산] 비야디, 브라질 전기차 16만 대 양산 이어 현지 배터리 투자 추진 - 글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaEtxU1hsT2NSLUFnWG9rSWZVOG1SZE1HMmZQdTEzNnY4TDhSNDRnZExtV3ZPYlJxbHlzQTNOSzJ6SlFITE52ZXloXzVSX1pxeDJ1WEhyMWE0U3RzS0VHNVhjQzlIX05STEN2Nm42Q3A2d0dBbDdPc0lKbmxRdEFOUmVn?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "Tue, 08 Dec 2026 04:18:49 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Investment"
+        "Samsung SDI"
       ],
       "market": "KR",
       "priority_score": 9,
@@ -949,40 +838,6 @@
       "priority": "B"
     },
     {
-      "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 - 디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
-      "source": "디일렉",
-      "published": "Mon, 07 Dec 2026 02:02:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "LG엔솔·SK온, 내년 국내서 ESS용 LFP 배터리 양산 - https://www.2news.co.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTWJUcUFoQUx6U1JOcFNuT1JFRUQ0dmVsSmU1NFF6UFlLem1UUXJseTBFN3Q1QlIxVTk1eHNoV0pnME5EdC1yLWt2STZ6ZmFYWVN3c29qRnhGY0JQMjVPZklUUGhhTVkx?oc=5",
-      "source": "https://www.2news.co.kr/",
-      "published": "Sun, 06 Dec 2026 23:15:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "SK On",
-        "LFP"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
       "title": "Samsung SDI Begins Shipping US-Made LFP Batteries From Stellantis Joint Venture Plant - Electric Cars Report",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjZSN3RHQS1EVVFfS09sM0JHb1g0RnFNNktaRFgzeWlCajBVbExiYXl2UFlFTlQ0WkJsLXBrLVpTQmxTNFlELVRtYkNZVG1yMkpfVFp3WU5PQjlORU9VUHE1b1I3Mkh3OGRuSEtGN3lxNW1sRVRkWG5TTm5UWjhBa2s2NFpSSGNVbU1mTXJTcXM4S00?oc=5",
       "source": "Electric Cars Report",
@@ -1001,7 +856,7 @@
       "priority": "B"
     },
     {
-      "title": "“엘앤에프, 실적 부진 불가피…목표주가↓” - 증권플러스",
+      "title": "“엘앤에프, 실적 부진 불가피…목표주가↓”-증권플러스 - 증권플러스",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qLUU0MUdsNjJyVGpQNjVmSUgtX3doRFd5V19wZF9aQlNLU0lJdUVSQXNobDBWSmppdm5GQld5V2taTlExSkEwbk1nWks5VlpWS2dmNk9SWQ?oc=5",
       "source": "증권플러스",
       "published": "Sat, 05 Dec 2026 05:44:51 GMT",
@@ -1017,47 +872,312 @@
       "priority": "B"
     },
     {
-      "title": "Samsung SDI starts LFP battery storage shipments in US - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2YtaXVLWF9RM0J1UnBjcTUxdzVlWGFBSTBrcklNV1Rlbkh0bmNMMlZkaVpyckQ2bUg5Sy01T1dPclVqNUo0NFZLQWdoYjZRd0FPLUJzN0xRdHhXZUZxVmdzVlRJbnpBTjJCWDllNnl1S1JzbVlVRnpuaFNlWHR5eVpnbUw5M1VWUWdpZklMQ09LeGRUR3ZhUGN6Y2RnNkdRTFFRV1VMM0ZIaVU4azNIUUFxYW1pMU9TYUxIaHpB?oc=5",
-      "source": "KarloBag.eu",
-      "published": "Sat, 05 Dec 2026 04:21:41 GMT",
+      "title": "엘앤에프, 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설까 - CEO스코어데일리",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YWllX0h5eDl2NmJCdE8yWWdtLUpXRUFGcm1TRUFqanRrcWVpUkJKY19SSVdVbDVYMTVUMjRKNWlhdDJiVWp6aGRTZFYzTWsxYXAtMENtanFsOGg2ZUFab0JvQTIybFU3?oc=5",
+      "source": "CEO스코어데일리",
+      "published": "Fri, 04 Dec 2026 08:22:14 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "L&F tackles out-of-the-money CB - International Financing Review",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HdkEzWU5yTHFZSjg4RXpqQ1d5WEpKdjF4aHo0TjBtbmFmNXZxdHRXemNjdUhrZzF3THBVbk5UdzUxWlVYakVJeUZPVzdBQlpoeUlUVXktWk05ZFgwMkdaVUxvRXV3UkVzd2ZFMkF1N3dnc1VJaF9z?oc=5",
+      "source": "International Financing Review",
+      "published": "Fri, 04 Dec 2026 04:09:30 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "EN",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 2667억원 해외 CB 발행…기존 교환사채 조기 상환 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2Nk5XY1lrSHlUalgtbmlMZ1lhV2JIMEE3cUo5cE80dUtuSlIzaGtvLXl6NURxQ2pNSktWSXZ3aWdHeUdQY1dzWGFRZ1N3UHVhdjdMNGJ2OHY1R2RGNGV1VFgteU15WTh0TkFn0gFvQVVfeXFMTnAwa2Q2VDJtMk1wNG9vNlp0LWFsaDNmYXlrT1BHWE9qZE5Nb2syN08zZmhHYjduazQ2QXpOZmo0LTlHTzhwQ2NlNmdvVWs4UU9WcVM1YWhjZ0g2ZVk1YWlLZEJtTU50dzNyR2trLWJ3?oc=5",
+      "source": "한스경제",
+      "published": "Thu, 03 Dec 2026 05:36:49 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 CB 발행으로 기존 EB 상환 리스크 선제 대응… 재무건전성·주주가치 제고 - 디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fSnFFaWdqUE1ib19QbHBPWWRGaWw3dWljeUd4a0pRamJFeXJBYnMyRUc0dGF6am50ZU05WUttdjBadFgycDZTU1BpN2hOOVZ1MFk4NXZXT3dTUFRBRzZOQUUtdlg?oc=5",
+      "source": "디지털데일리",
+      "published": "Thu, 03 Dec 2026 04:12:36 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 CB 발행으로 기존 EB 상환…“재무안정성 강화 일환” - IT비즈뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02UUJnVkNEWmU0QUlGVWRNdEV6R0dRXzVLaWtvNENOc1lmMkY4UUlGdy1ycHN3dHJiTWNUV3ZMTms5WFM4ZUphY2gya1hxR0ROQzV2bzM1dWVCUWhaMDBjemswZE1Zc3lSTmFobg?oc=5",
+      "source": "IT비즈뉴스",
+      "published": "Thu, 03 Dec 2026 01:42:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 2660억 규모 해외 전환사채 발행 추진…기존 교환사채 상환용 - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VlozZ2RWZjlxeEZXTjdON1NtakJIYjduMHZoN3gxS2xGbVdXcXRXWWIyWDZqZnV3V2R5em5BWHk2RGZrdV9Jb1dQOUd3SExWeGtzS2tWMnNUNXBZeldYMVV3S3k?oc=5",
+      "source": "뉴스1",
+      "published": "Thu, 03 Dec 2026 01:17:44 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 CB 2667억 원 발행…재무 안정성 확보 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zXzZraE44YUpha3pDYU12X1p2eGtZUjZDakdJTmkyZGpMdHR4OFRZQW5xV3pab0JYUzNWZGJ3ZzVsbGtYZkhzZmlGVnNRdC04QmtOdmVENkpUQ2o3WDh2dnVQQjNhYmJDcG5aRGJB0gFzQVVfeXFMUFcwSDd2bTlHR19OXzd0cjVkX1FoVm9ENjQ2MGpFWUVQa0xvS0MtZlBoZ3pOZWJwLXB5SG9fWU9JZS00Qm5hTk9fMlVrZHUwREZraXdPZmlFQVJkblhNZnVmbmk5SGJHeENLLUN6dU83TnRwbw?oc=5",
+      "source": "한국일보",
+      "published": "Thu, 03 Dec 2026 01:10:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 교환사채 2574억원에 재매입…신규 CB 전환 땐 308만주 발행 - 리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SM2dUWDRqSGxVZlB5NEVjMWVFMGVOQ21YZWJoVUtIXzhHYU1YU29CZm1jcjZQSFNWdlZ5X0JsWS1BTlB6LUNPY0xYR3FZUnZiM1djRFhIbmtlVzFXWnFJOXFndTJWODM3ZndGd2xsV3Y?oc=5",
+      "source": "리드경제",
+      "published": "Thu, 03 Dec 2026 01:09:50 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 CB 발행으로 EB 상환 재원 확보 - e4ds news",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQ0xOYVJMOGlxck5GZkFESlBQcF9WbjdPdlYzOHQwSXJDNUFPQ29vOXJjSnIyTUFzZ01OMXJxbXdaNHVuQVVYUmpjVy1SaGRtcjhhMnZB?oc=5",
+      "source": "e4ds news",
+      "published": "Thu, 03 Dec 2026 00:58:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 전환사채 발행…기존 교환사채 상환 재원 확보 - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYTY2NXBHMVpWbmRicnl1NlY3aUJZRkNpaHYtQ05kMkdRZm53WWZkSlB5REZoTGZYcDc3VTlEYjN4N21ZUVpBWk5hczZERmhubXotZkJ0WmlVSERPMFo4aEdKVTVnN1l2OTF1TGdDNkdYZ3Y2bDlNZVVza1pzMTVGazg5SXZadw?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Thu, 03 Dec 2026 00:48:13 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "엘앤에프, 해외 전환사채 발행해 2천700억원 교환사채 상환 - 연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DY2s5V01Md2dLWVBBd05hMzZMR2dqWXFraG5LUHRxZVVzYjIyRW5McXJ6MmVoR2twWGd2ZnNsbC1pSjBfYVFnRVhlQ2Z4YTlUUndSQVJ2cGJwRWZfN1dZTEFDUUlJTWpndThMQkRLVW1SaTQ3?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "published": "Thu, 03 Dec 2026 00:35:24 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F",
+        "Investment"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "Redesigned electrolyte keeps lithium batteries running in extreme cold - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVRTYXlxOEo5cjlpcWVLTnAycXIyNVBEQ3l6aXIyTG16R0tCYU5YSTh6RGZmeDlHS2lvczY4VW5mYXBGWWFsU29IOFlyUllESDlSTllJWkMyOXhpeHNabHNoTFFXZlFpQmF4Z2lMUDA1cWhJcnBVZ2FodHJUSHRwWl92MzRWQzdMUml4cjVoNW52ZXc?oc=5",
+      "source": "Tech Xplore",
+      "published": "Fri, 11 Dec 2026 14:40:06 GMT",
       "category": "material",
       "categories": [
-        "customer",
         "material"
       ],
       "tags": [
-        "Samsung SDI",
+        "Lithium"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "Researchers increase energy density of solid-state lithium-sulphur batteries - electrive.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnp2dnd1QWdTMjBzQ0U3RFBUSWRBWWJic2RKdElDM3pyVWpETTh4bk90akMxSXk0TlJUR2hXa3ktbTRDV3NsRmZFV2p2aUFnX21LMXpzeVg3UE5faDRhT3cxN0s5U1JhX1lkU3FDZmh1NTNfeGM3YXl5R2o1dzV0VVhnNGdoRzdnbUttQnJGQ1Ztam9lU1NEYk9nc3dVZ3dSTV9QcmduNVdFNnQtSFJ4WnlPYVo?oc=5",
+      "source": "electrive.com",
+      "published": "Fri, 11 Dec 2026 13:29:12 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "양극재 쏠림 벗는다…포항시, 리튬인산철·에너지저장장치로 2차전지 체질 전환 - 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IVjRnc0s5OXBYYmNtcDJ0OGZySEs4b1UtV2lVelRiNnNZeHliNk9Zd21jUjNSdzFzYmM0azFSdE15Zlg0a3I2M1VfakVEX0ZncE0ySnhvUEFWaDFHend4cmx3?oc=5",
+      "source": "매일신문",
+      "published": "Fri, 11 Dec 2026 08:20:04 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
         "LFP",
-        "Market"
+        "Lithium"
       ],
-      "market": "EN",
-      "priority_score": 9,
-      "priority": "B"
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
     },
     {
-      "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant - Electrek",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzh6elZYSzl4YnhyZzNuMGpCenRMRjhNWjUtcVpqOFM3UGMwelA1RExSdUhaYWp2bDlPTEhPWTdMeThPaXpsZkU4eDdhb0lKV3BrTGdYTkloUmFEQUZzRWdkUURJaGJNU2NxNkVQOGoxMkZxNnRtUWJYZ0wxaGlzb1p3enM1aWd4aVY2RjhqanJXV2pER0xGSWhiVWRIQlFqUC0wZThkdW1JSnM?oc=5",
-      "source": "Electrek",
-      "published": "Fri, 04 Dec 2026 23:34:00 GMT",
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수 완료…원료 선제 확보 전략 - CNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kYXFtVk51Y251NUQ4MS1GYUMwQmg1LXJGX0duSDZSdWFJb28zN2FZZXVrYWdrTXBfdVFocndZc2JmaE16SmRBWUdBVzlvRXRjWHg3UmVMd0p2LWlTNWhDSmFocTV6NEYyUWZBYjk2cndoSzFfSTdZ?oc=5",
+      "source": "CNews",
+      "published": "Fri, 11 Dec 2026 07:30:00 GMT",
       "category": "material",
       "categories": [
         "customer",
         "material"
       ],
       "tags": [
-        "Samsung SDI",
-        "LFP"
+        "POSCO",
+        "Lithium"
       ],
-      "market": "EN",
-      "priority_score": 9,
-      "priority": "B"
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
     },
     {
-      "title": "Lithium-ion batteries power popular holiday gifts, but firefighters warn of serious fire risks - WXYZ Channel 7",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGZpTG1IRUg3bzdSdnJOLXpjQzAxZzhpckItZ2VDZ1FjNVRqNjEtZktPV1k0eFJhbjNoLTliYkMzMVZidndYUmtWMF9SUHBkY1E3WUNqOFJTOWNyWHVWRHlnR2YtM3pTSWxpWDZpSHFqOEV6akhEcnRyVmJrRGtlRGFwRHdOcGU2LV9veF83aDZoWmx5b3Q4UlJPTUowbWNfRS1WTmdyVFg1eHFQVWVtdEg1TjNLdzMydVFN?oc=5",
-      "source": "WXYZ Channel 7",
-      "published": "Thu, 10 Dec 2026 17:23:22 GMT",
+      "title": "폐배터리 재활용 용액서 리튬만 골라내는 전극 기술 - 비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpNF9XRmwxVFc2YjZRc0xIbmUzaC1EaFF4RjFzTllUN2c0UmlqZmZpbzFxYkJISDh6c3BFb3hsVXBOZE9Edjg2cDJVbzJGXzR4SDBjX09VZmdLSmtnOXpYN3BUNzJfdw?oc=5",
+      "source": "비건뉴스",
+      "published": "Fri, 11 Dec 2026 05:00:12 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "Lithium-ion battery sparks fire inside Louisville garbage truck - whas11.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUHI2RFBZajdMVmNQOGkwclppa25fQmRVQndoZWU5dXFrS0VJSTUyZEN0emQzTVRzSHExVEhFVVUwaW44cjJKandwUEw2R0lIaFd2SGlMRkJFaHlWaGt6NnZPSHpraFNxLXBZRkxXYzI4WUt3YVdhQ0F4LU1Fdk5oQ2Jrc1NaOXN1Y21wSnJaR3RSdHpjQXhRR2ZtWXBtZk1oRV9lWVZsV0pxTDR1bEhjSnIwQ1FyaDJaYTJzSEtSaDA1ZnNhXzd5U1RDNUZxMGtOODBSU1hFbnhEYmR3?oc=5",
+      "source": "whas11.com",
+      "published": "Fri, 11 Dec 2026 04:08:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "연세대 배터리공학과 대학원생, 리튬 음극 보호 기술로 산업통상부 장관상 수상 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVUNOZTduOVBBR3ZJSWdCOTEyV2pqV0NHRjJLNWJKSkJMVG01UDl4di1QenlqS1dtQS05RmJIZjFoUGd4UVlNazVsSURNOURMOTVRNnhDNTZzT1I3UkxuZkc0bzVJOTZHTXl6Uw?oc=5",
+      "source": "베리타스알파",
+      "published": "Fri, 11 Dec 2026 02:59:35 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "Family loses Holiday home, 2 kittens after fire likely caused by lithium-ion battery, investigators say - FOX 13 Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGxtUU9BRnNTLUlNc2ZIanZ4ZlRvNWlXTW02bXVBOGxka3NlblZLalhJZG13bjJPR3lXTlNhalBtdnpCZU9ENW5qbFVRamVOX1NRZ3VJbFB5Y2dnalBWYm8xTlBSZkZKRjNESEFVY0FRaHZIVU1qWl94cnZWcDhkTG5EcWhFNzUxZS1OdWl0ek5Eend4ZHFFZkxZRVVobHlndHI5UmtRTUktRGpUbHZkSG41MHFvM0Y3aGFfcThJSWVnUDN6WHVLb9IBzgFBVV95cUxOTDJWQzB6NVpIOHVMUVdNOHI1ci1ta0NVSTd1dm8wN3ZpT3VXS2JEMF9LbVJrQ0lDeGxoNjg1SVhmdmdnZEI2dndQUlFOQzdOdW5IQVdic3dPOFQ5TWlWMDBiZ1BORHV0ZlZzUHZKRnZ0N0kwUzZ4MzNKaEpZUzZuLUpONVp4OWRQdFlFRkRFeGt4LTNGOUhqSE1KVjR0LUJ4Q3FZcVIyeEZrVkxJZTVRUkFhcjBaNnRBZnB4X0d1QzF6Y1lNZm54ZWdpZUlrUQ?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "published": "Thu, 10 Dec 2026 22:34:37 GMT",
       "category": "material",
       "categories": [
         "material"
@@ -1102,98 +1222,146 @@
       "priority": "C"
     },
     {
-      "title": "Batteries inspire positive solution for lithium recovery - https://environment.ec.europa.eu/index_en",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeE9ocTIwUFd4YTQzTTF6MUFWc0k5b0VjbmVZV2lhSkhhbnVrdENjWUowVzZtN0hXcFJpc0RxbHVVNUJEVlZvaDNFVHMtQ3IxMTZSU1N6UGg1dHc0ZU9ZMTdSV1RjclotSjdTV2xiSHJnVDBZTUgzQTBBOGVIVlV0dThrOFJRVVVTVFB3enZuRHdwbVhHX0l6ekh3ZVo2dWRxa3VOeWd0OA?oc=5",
-      "source": "https://environment.ec.europa.eu/index_en",
-      "published": "Thu, 10 Dec 2026 13:56:10 GMT",
-      "category": "material",
+      "title": "Researchers tore down a Tesla and BYD battery to see which one’s better - ZME Science",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GZ19uUWM1UDVSYUlXbklRc3BZWXZsS0RtUE9sNG9WRUxZX0RQaFhmYlQwTFlVdkhSM0x4UzdPQ0NkcVNzVVoxS3p4QXEzUk9aUFlCZldVOFJSRlBnSHRyNTM3bDduU21MVDlNZXA5MA?oc=5",
+      "source": "ZME Science",
+      "published": "Thu, 10 Dec 2026 09:23:49 GMT",
+      "category": "customer",
       "categories": [
-        "material"
+        "customer"
       ],
       "tags": [
-        "Lithium"
+        "BYD"
       ],
       "market": "EN",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "Trump Signs Legislation To Prevent Lithium-Ion Battery Fires - WRFA-LP 107.9 FM",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3R6SVFtaVowREpPRjVaU3VkelFWTC1qNDJLNEQxbE13TDZoajFZNlV4LVR2ZFNNSVNSSktOeFV3aWNZRlZFVWdKdTVFdnhBOVVZNy1PeWZqdXZ3OHd4X2dOQmVCRU9CdE5TRlZpVlN3aW5YZzdQaWwybHFBYkd0OUNjREEtQmFycE1xVw?oc=5",
-      "source": "WRFA-LP 107.9 FM",
-      "published": "Thu, 10 Dec 2026 13:26:57 GMT",
+      "title": "미중 배터리 공급망 분리 가속…K-배터리 기회이자 위기 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UVENmYkdKWUJnNE1mQkl6ajd6WVM0NnVsMDk0TFJkZUF2T2dsd3lIX0MtbFBibVp4eWdNRjJneDEwaFJHMzFEZF9YcjZrZ2x5R3ptbW1oYkxSNUdVTTRLd2VWYV8?oc=5",
+      "source": "포쓰저널",
+      "published": "Thu, 10 Dec 2026 06:45:09 GMT",
       "category": "material",
       "categories": [
         "material"
       ],
       "tags": [
-        "Lithium"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "President Trump signs lithium-ion battery safety act for e-bikes, e-scooters - News12 | Westchester",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZXQybVhuM2cyVnZvaC1uS01CN3BacVhoNDdVMGpRa2pFejB0Z29xM2pZQ1lJaEV4MnVpenYzbTIyeE03QjdHZXZpa25LZTVkdDZHMGJLbFpqWlIzMXFJUEF0ejFKejVpa0xuekVyRGtDbDdmNmtoZHVteHB6NGt3QURiOHZrcGpENGR6WHVHZEM4MTlBazJHOXZpUWV6T05BZHFXSTFLX1kxemRfUlR2N2JEY01tZnFuazNnMGFLNldsOGJ4LS1INm1GSkdMcEpOajFDM2xR?oc=5",
-      "source": "News12 | Westchester",
-      "published": "Thu, 10 Dec 2026 11:54:44 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "[신제품] 스탠리, ‘20V MAX 브러쉬리스 대패·탭리스 리튬이온 배터리’ 출시 - 고카넷",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZk9haTZUZDRGVG13eU5kZE04OHhOTmpER2tmSkpxU1JiVFVYaFNFVnVRYWZ3TDFpNUUxdVVSeFZhb1NUOHZrR05WTHBadDRrOVRJLVA3bjFZMVk?oc=5",
-      "source": "고카넷",
-      "published": "Thu, 10 Dec 2026 07:00:12 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
+        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "Lithium-ion batteries keep firefighters returning to Rancho Cordova fire site - KCRA",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0NWMUgtcTRrREI4ZTlLYWxSRmU3UHpnbEhhbzR5elBuelYwdVBlYk9sM3RwblVucDlmUERHUF9YTFZTOVhJbEdfcXcyUGF1elg3MFBaX2paLU5XNklHdDlCQjlDb2tTLWN0U29iSVBVWm0tUGgtaXJrcmd6ZUhrTmxqZkttM01oRWpUbmxaV1NNa3V4QWJJ?oc=5",
-      "source": "KCRA",
-      "published": "Thu, 10 Dec 2026 02:37:00 GMT",
-      "category": "material",
+      "title": "KGM, 렉스턴 PHEV '中 택갈이' 논란 일축…삼성SDI 46파이 배터리 도입 예고 - 더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXQnl0SlBmSmFremVBQXhHY09zV0EwWEdLTXZkSVlJZFVVTU1TMlBNQVBVRUsxT29OeHd4UXhYX2lkWnUycFdNczh3bGp6c2pFQ3kwMzYwSERwd3dYcXBLZmFHYw?oc=5",
+      "source": "더구루",
+      "published": "Thu, 10 Dec 2026 04:50:46 GMT",
+      "category": "customer",
       "categories": [
-        "material"
+        "customer"
       ],
       "tags": [
-        "Lithium"
+        "Samsung SDI"
       ],
-      "market": "EN",
+      "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "Lithium-ion battery sparks fire at East Providence warehouse - WPRI.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEtMcjNPTnZKbUV0eVVzZUw1YWJnWUxRR2ZFUkdocE5ZYzhzZDNETTNySnF6R1N5U0hiTkt5ZncwZXVCWDg2YmMzeGtjVWswSVcwQlktdlgtM2pLNGFXRTkyQ1JaLVJvNDhMOWpUUGF2NGdRTzdzYjFQS2taeElnam5JX0ZxNzBULW1QTkxJclppZGJVNGJiV2MzTnZNLW8wOGJWUmRwbWszdTg3SXfSAbMBQVVfeXFMUGdCVkZOWUh2MzJ5RFNHcEdHdGlHM1A5SGVZU3A3d19GVWMzQ25XX3ozQkxlUEFfLUpDU29lbFJxMkkzRFkzdzVpU3kwaG9jenFDXzVDZ0ozRlRCYktTTm5pbHlpSERIeXhYaHpsSHBfbVFvbW56OG5xR0I2TnFIVWlOSl8wS0g0b1FTOVlIU3ZiV3FVcUJ2Y0RpaThQa1BtMzI3UGpQUjhqdWVkdGRrVjRVMlk?oc=5",
-      "source": "WPRI.com",
-      "published": "Wed, 09 Dec 2026 23:21:16 GMT",
-      "category": "material",
+      "title": "[단독] 현대차, BYD 배터리까지 뜯어본다…정의선의 中 전기차 승부수 - 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTFZhME9pR3hZTE5mT1YxN3dlTFJiZ3hvUlpHSGsyU01pQkh5OGJpUFJPNE1KakhOZjRHVDc3cTZKb19QQnNzWFdhMDdLeUF5bi00VW9RelZvR21ST09BUXJva0ZvSElPamV0bFlpSWRaNEhpTVQ1R2dlM2pILTAtNlZWZEt6YktBdjZEOExWaUkxN3JLSkxMdlRmZm1nUzNTSEJrSG9tbVRDbmFFcTNNbHJmVlRSRFMteElCZjFuTU5pcFJ0d3VJRUttZ0ZtRmRjdmZPdjlPZDR0UFBLUHdrcU5OYS02MFpzRnU0NkR6SzhqN3dFSUdiZ1VFck5tX2NTNDJ3?oc=5",
+      "source": "데일리안",
+      "published": "Thu, 10 Dec 2026 03:33:00 GMT",
+      "category": "customer",
       "categories": [
-        "material"
+        "customer"
       ],
       "tags": [
-        "Lithium"
+        "BYD"
       ],
-      "market": "EN",
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "시높시스, 삼성SDI와 맞손…가상환경서 배터리 공정 검증 - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xb0haZ1UxNXZKUFhyVGY4V05nRnZiY0hmREp1SmlCREhzM2tEcm1aMlZ6dDBhaEtKNnA1Qjcwb3ZDU3lZWW9FZnNRcjhLQmRLaGdIdHVZT1lYUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "Thu, 10 Dec 2026 02:21:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "삼성SDI, 차세대 각형 배터리로 대한민국 기술대상 대통령상 - 솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UUNZYUo3bkhpSnFFVjA3QlZPQlU0R3Btdld4Mmd2RUdnVVI1bUp2Yml6S3d4NUN4alplY3p6c290NnRrZktqUVlnTVFEM2ZWNjFvdW1OTjhxY1cxeTh6WnFFRmFzZGRCTC1CYUxvOFA?oc=5",
+      "source": "솔라투데이",
+      "published": "Thu, 10 Dec 2026 01:18:52 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "삼성SDI, 전기차 넘어 AI·로봇으로…배터리 영토 넓힌다 - 아시아타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WZDA2V1h3eXBPTTUxZnZCb2RKUVZMSnlVTTREeVdjd3g4UWZqclVxN2FkdHpnOWU1VUtKZlhJbzZQUzQ0M25XdjZkNE1NU1RINnRoM1NKTk9mRFlQd3c?oc=5",
+      "source": "아시아타임즈",
+      "published": "Thu, 10 Dec 2026 00:54:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "시높시스, 삼성SDI와 맞손⋯ 배터리 제조 디지털 전환 협력 - 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcHBSOHpXd2dtanE1blZoc0U1LWhja0duVFN5Yk02SWdlelBKZHlkdExjMDZ5dksyYWllaWRIdnh2MGtFX1pwWkdwT1M2LW1zMWNBS2RLZWEyZw?oc=5",
+      "source": "브릿지경제",
+      "published": "Thu, 10 Dec 2026 00:23:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "KGM, 삼성SDI와 46파이 배터리 개발···토레스·무쏘 후속 전기차 탑재 - 뉴스웨이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GT0pVOGpzWWNreW5Sa1lIV252QXI4OTNwLTZRUm0zTTVEZF8xSWZQaXNUOWpUQmZfcWxvMUFqZks0MjRHQWplc1NyU3p5eFNYaGEtOENlSWlfRm5YdWpGRjlYUGJ6WWw3MWc?oc=5",
+      "source": "뉴스웨이",
+      "published": "Thu, 10 Dec 2026 00:01:46 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
@@ -1214,14 +1382,13 @@
       "priority": "C"
     },
     {
-      "title": "삼성SDI, 대한민국 기술대상 대통령상 수상…차세대 각형 배터리 기술력 입증 - 포인트데일리",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSU8zQVcxV2xHbE5JeTFSSmRSU0V0STBQTHRQLTBTZTBsaEN0VEcwRER3T1lUU1NfU2ZIMTJ3bUxYS0YyaUdvZHo0WklyZnAteUNYblhIei1TZUtDUVp6aHdnUlVNUkVnd0d3LVlFOXXSAXRBVV95cUxQV1AyRlJsSFpXMU9LX19QMEo5UW84elRKSUFLVGVIMlpFUUswcFNQR3c4bXZGZlNiNEl2OGUxZnBJdGZzWDdnRUxTREFISldSZXRDVzdadmRvTndUMkVCZVQ0b0pPSVJUSnVJYXFqdnhVaEJGMQ?oc=5",
-      "source": "포인트데일리",
-      "published": "Wed, 09 Dec 2026 08:19:42 GMT",
-      "category": "material",
+      "title": "삼성SDI, '전기차용 차세대 각형 배터리 기술' 대통령상 수상 - 소비자가 만드는 신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GWWV6SW11Zk41dHk5dU1Ra2JSYjdBNzl4cnJyeDdLNHFzSmhZWWNqNDYwa3o1MUR3aHNJUmM0OXJwZG1FRno5aTZxOHBDUGpieFNNS1NzLUZuWmtOSUwzOFRwS2wycm1WdmcxRnh1RWc4ZTA?oc=5",
+      "source": "소비자가 만드는 신문",
+      "published": "Wed, 09 Dec 2026 08:22:27 GMT",
+      "category": "customer",
       "categories": [
-        "customer",
-        "material"
+        "customer"
       ],
       "tags": [
         "Samsung SDI"
@@ -1264,6 +1431,23 @@
       "priority": "C"
     },
     {
+      "title": "삼성SDI, 전기차 배터리 저항 30% 이상 낮춘 혁신 기술로 대통령상 - 메디컬투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZ3dKMGlibEtKak90b2J4dkJCLUJGWURsLUozMWROSjY3QjR3Wkg3a29mQlRadWN2WnV6Q19kY2NOX2xuYlU2S2k1TEFwRDNhYTRid2lxeDY0ZW0xQU1IOUF4WUhDa3JzQk1DQQ?oc=5",
+      "source": "메디컬투데이",
+      "published": "Tue, 08 Dec 2026 23:54:45 GMT",
+      "category": "material",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "Samsung SDI"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
       "title": "BYD Megawatt Chargers Work in Extreme Cold - GreenCars",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwdUhXeGh4Z2IwdHEycFpiWktlZUJyUV9ZWWFCcUFQTGF0aUpwamFZazVGbkMyUFJWbXRsNzFpTEhMRno0YlFWdU0zZ29yYzRsdnktU190QldJUS1kX3pBREFEWkxmTGlVa0FENDg0cmM3VnY0Z0s5V0V1c0lEUQ?oc=5",
       "source": "GreenCars",
@@ -1280,89 +1464,65 @@
       "priority": "C"
     },
     {
-      "title": "BYD likely to build new battery plant in Brazil - electrive.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHZhZXJlYVV1bVJvdXhsaDk5LXRKeTI5MlZOYS00TEpjbVdPV0Z5TFFzWklILWhWOXV1QzdyQlVqekFtSXZQajNHeFFrckpaeWswUmNNa2VyR0VBenI3OXlFcVNHVkRNMTdrRUlDVEstblB3Sm9UcVVxX3hucUhaS1BuNy1yTEw5ZEdvQjN3?oc=5",
-      "source": "electrive.com",
-      "published": "Tue, 08 Dec 2026 11:30:00 GMT",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack - SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQalZCaTZSaGVmQ3FkMmpQZ1k5eWlLWWpJTXlIMlFHSUFESkEyckQ0eDVzRXhFY1htNHdjSWk0YlZ4TFJQT3JTU1Mta1BKak9vUC1wbUhHVFNKMm9LTHZqZnpaa3czSnpuX1ZtRjdwYmUyenZrM1VGS0dkWVBtVC1YR0g1ZmlVYlRRc1dEeHdqb29NZnRvRWhfYjFTLXRWVDl5TlFyX2ZMNkN6cGEzN2lHM05YdkplLXPSAbwBQVVfeXFMTTBkY2M0Q0Y1Y0VjSDY1dnZaVjhWSlF0b3BzY1VXeTBuT0RIVU5WMFlwRTUyNjFUUVBsYVo2cThHZEZxYjlRQkdZOTczNGZaSC1nTXdmN2NTdTdfWjcyYUZCTWxOYXJqQmxtZ1pNM1Z0Zk44RDJUR0ZXVkZMUjlSTG81WkNFSXpMdDR6LWZ5ZzhsNVhmUmF4dmtRU3IyT3huMDFwQWhVNEZESFhRclhwUzBBc2d5aFMwdzBjc2c?oc=5",
+      "source": "SecurityWeek",
+      "published": "Tue, 08 Dec 2026 10:50:20 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "BYD"
+        "LG"
       ],
       "market": "EN",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "“통과된 생산세액공제는 면피용”…배터리 업계, 제도 보완 촉구 - 전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HX2VlZnlyY0kyNU5PaVpUeWo0YkRBYVlMSHBQTFlwWFpLWmRzZGY4MVJsSFdNNi1SYW0tM1g0TXRjcGt1NFBpY1kzVXlKQk8wSzNtWXY0MmpXQTdBcVMyZnZaREJRcDFPcjRKY9IBcEFVX3lxTE53TGdZTnJPczQxeFFpTTl5M1E1UlNfdVZKS2kwVUVqT09aOEVFUG5OODZRaFJXUHRBOVZRZ25BSzBDRU5rdjJCNlNGMnRVVTNGRlBBZkduYWN4cjBXUmhxZ0NWOS1ZalItbXpJLW00Rm4?oc=5",
-      "source": "전기신문",
-      "published": "Tue, 08 Dec 2026 10:35:29 GMT",
+      "title": "전기차 배터리 양극재 적재량 24%↑…LFP·삼원계 격차 더 벌어졌다 - 공감신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3aFpSV0RMdndrcnpSTFEtRVhSeVA4LURhdWlrdlVLRnVRNDRWbHI0WHZ4QnVNMFRTcjNtenVYeTV6eWxJMkJZUENWRl9WdkdtQXEzbGVOX01yMUl1RUtPUGpMQXY4dFk?oc=5",
+      "source": "공감신문",
+      "published": "Tue, 08 Dec 2026 00:58:32 GMT",
       "category": "material",
       "categories": [
         "material"
-      ],
-      "tags": [],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "에코프로 8%·에코프로머티 9% 상승…이차전지 반등 신호탄? - 핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yS1ZjZEFtLXBuWW4tM0NOaFdTWUdQMmF1dEdza0k2NzZNdXpWT1E0RldTaVNiajVmS1VNV3R1aDJlSVQ3MjJzVnIyQmFHVHBvdkdFeXRiQkRDQ3VnTUZhNEpaLVJMTlB0WnJvVDVSNGZTODV4ZEt30gF3QVVfeXFMTTJLVmNkQW0tcG5Zbi0zQ05oV1NZR1AyYXV0R3NrSTY3Nk11elZPUTRGV1NpU2JqNWZLVU1XdHVoMmVJVDcyMnNWcjJCYUdUcG92R0V5dGJCRENDdWdNRmE0SlotUkxOUHRacm9UNVI0ZlM4NXhkS3c?oc=5",
-      "source": "핀포인트뉴스",
-      "published": "Tue, 08 Dec 2026 10:22:34 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
       ],
       "tags": [
-        "EcoPro"
+        "LFP"
       ],
       "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "생산세액공제 국회 문턱 넘었지만 배터리업계는 '속앓이' - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbURXRHEydWNiQ0c5Q1VwWVpGU2dJTzgxYjJrYXdUVnNUR0xtMXdHTzNBczgxYlZ2RUhDb1FlSW1UdHVuUVZLcFp1ZEpqZlNNZUpTUjctNGNqeVlIbTlmT3NadTlLR1VXUnhkMtIBckFVX3lxTFBOcUxYRFdCOVEyYTZvbS1GQjFYcFpjMkZyWUJUamY4QlVKRWZPa1piRF9BRnNodGt6Qi12SWpNRndrc3FjVUdYdzBMZUhpeGtSa1N6dkllcHVaeXl0bExXczRrVHJlUjQ2WXIxSld4OHFpZw?oc=5",
-      "source": "머니투데이",
-      "published": "Tue, 08 Dec 2026 07:58:44 GMT",
+      "title": "올해 1~10월 전기차 양극재 적재량 23.8%↑…LFP 비중 66.8% - 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelJhM08wcXVSQVRCM2ZTX0p4VmV3TUNuM1prRUFwM2IyVVpfV3ZoUHJJcFBuUnQtdWt1SVQxWWZxeWZKaXU4LV9TRUV5Y01faURRWmd4aV9Kd2h3M21oUjR2b2V4cU4wa2txWFl2d0N0eDUyQ3NFa3YzSXFIWFZyM1lwT2E?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Tue, 08 Dec 2026 00:57:44 GMT",
       "category": "material",
       "categories": [
         "material"
       ],
-      "tags": [],
+      "tags": [
+        "LFP"
+      ],
       "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "구미 이차전지 소재공정지원센터 개소…양극재 시험생산부터 셀 검증까지 - 대구일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcVFnaTJTb3ozbjhBamtrSGhtckIxVHZNdEotS0RtMzVjNU1oQ2d0alhyZlZRZlF3X1ZlYktLM1o0QVFuTm5hSV9MOWg4STNWUWtUemxjVHdCNGV2OTdMdUVRQUhldjU5?oc=5",
-      "source": "대구일보",
-      "published": "Tue, 08 Dec 2026 07:49:02 GMT",
+      "title": "글로벌 전기차용 배터리 양극재 적재량 24%↑…LFP가 견인 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90U21CU1hPX0dwbXBzdmZqeEhGd3Z1alhiXzRjLTFiMDloVG1pSVhTbkdERnFtR185cVZtdWpqcXUtTVYwVzNZdVYtZWQ3SmNwRUEyOTNXb0dENFXSAWBBVV95cUxQdUMwU2o3RlI1YWVUOU9yc0pfQVd5Vm1oeXJ3NHRFQUxLWXZxODhVMG81T3h0Yzd3SnViTF9ydXNMMmpPc25fU0R0YU5aT21mdDdJTHcxZUR3dVlJV19HN3M?oc=5",
+      "source": "연합뉴스",
+      "published": "Tue, 08 Dec 2026 00:27:35 GMT",
       "category": "material",
       "categories": [
         "material"
       ],
-      "tags": [],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "사이버 공격에 멈췄던 LG엔솔, 초연결 생산망 취약성 노출 - 전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41Mlg4VW9VdURLRlk0MWhxakNQVmpiOHRITGZHMmVNS1VtcVJHSGJCZU43T3lndU1fRmtoLTlBRFhEWnozZ3lZMzVBMVY3THJHVENKbjNhN0hKNE85eDZJa2xEX1VkbmItVlFjbdIBcEFVX3lxTFA1RnpLR2Jtc28xMjJ6c1BReVkyOWt0X0RHWXRuUVNvaURKUWs5cXVUUVdZT1pSOXVxTXExNUdaR2prdUJOejFHOFgwVlptZHRybXZscUpkUkZhVVpaemtIQXZubzY5Q0VVYzVtelVkTjY?oc=5",
-      "source": "전기신문",
-      "published": "Tue, 08 Dec 2026 04:07:26 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
+      "tags": [
+        "LFP"
       ],
-      "tags": [],
       "market": "KR",
       "priority_score": 6,
       "priority": "C"
@@ -1378,151 +1538,6 @@
       ],
       "tags": [
         "LG"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "LG Energy Solution Cyberattack Shows No Factory Is Safe - Cyber Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEhsSlNxOGZpbzV1UTNyM2gyUWNWaXZ0ckVBY1Y5Q2t6VndBZGF3V0k1WVZ5dkN1MVFfT0dMRXFUbW9haUxHcEFqZk45WVlRRXpINy1yWXVPeW5CTmRpU202RXE3eHZNbGowcUt1djdmZXVUT3ZVQy1xWWw4cjN2OWVhQm5CWUkxX0k0WnplQQ?oc=5",
-      "source": "Cyber Magazine",
-      "published": "Mon, 07 Dec 2026 11:33:18 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "Tesla, GM face possible battery supply disruption as LG Energy Solution plants go offline - Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT2w4UVJpcDNlS0tVbDJ5Qm15VDBLZ2c4aWc0cnVMcVlWa3BkWXBzcGNWblQwN3p5UjY1SnBiR2VOQjdTaFlISmUzc2JwcDZZalVVdmd3U0p6UHhNMzBxUFVLTkZnZDYwaWZ4bTlDR1ZhZklRN1JkQ1lLeHhfcFpxaGExdlNzM2RxdjVaNVY1RWpsNVJmRnAyWXl2cXVJQXBqTGpHb3FHZTlCTDFjOFZuSEZTNWRQRmt1aVNqWTVLTjMxSVhJcElmcmVkV1RMcnk3dGJEb0E0ZzU?oc=5",
-      "source": "Korea JoongAng Daily",
-      "published": "Mon, 07 Dec 2026 09:45:12 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "Industry jitters mount as LG Energy Solution halts plants after cyberattack... experts urge plans to maintain core functions - 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hMURCdGQxLWotbkhTUG1WVmZhTy16Y1hUZ1pod3ZpNV9QZGpFUURUa3hWazZXSUM2X28yVXJ3SXl2X0RXZnliWEd5Mjl0WlNmUU1lenRxdk5aekp6aUE?oc=5",
-      "source": "경향신문",
-      "published": "Mon, 07 Dec 2026 09:13:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production at 15 Plants Worldwide - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxeFBPXzF2RU54SDVleUNJdTRoM0kwaEV1c3hxN2dtcjQ2eEFUWEc3cnh6aDN6VUdyRk5mLTJZQi1WdDFaYU1tM1ZWTHg3clhXSzFmOFZheExIVm1ySjdJRThPX0ZyTDhXaUxwUVdR0gFzQVVfeXFMTWc5Q1N2Wi1mekI2NkdjX3JWd3VJdjFkZHgtcnlZOG80REZDemxRNzI5SFRrbDl4X1htNzdjTXo5bmJPLXlUU0tnR1hnd2VUT1dXVmhJV2hOdUgyYTlxYlZqSWNLRWpCOUhNZEx2QnN1d1RCaw?oc=5",
-      "source": "CyberSecurityNews",
-      "published": "Mon, 07 Dec 2026 09:01:33 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "Cyberattack disrupts LG Energy Solution's global production, puts LG Group on alert - The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SMmRmOTBOZGs2V0tIeHRIbExXbTlId0xVVno2ZUQyOVVkZFJQZ005VDhPeGRfaUs3Y2N3YmhCNlR0RTVyTXJiMC12UmtVWkpnVlBOemhvWQ?oc=5",
-      "source": "The Korea Herald",
-      "published": "Mon, 07 Dec 2026 05:52:17 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "내부 저항 측정기 시장 2035년 전망: 전기화와 품질 관리 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSWN1RlJHb3I2Q3pNdDZQQWlhQjhDRGl2SnlUMWtSZGdUdnVrblowYkdKQUExa0ZkWnFHemtzRl9WSVAyaW5IbTJmX3FRZWRlRVA3SGgzb3dHTFdxVVBqVTJ3Y3dpbUhsMXRtWkcxNkhHb01lNFVHdHdobGhYY09BTUdEeUJLeTM1dlEwdFJ1RTZJU3VSSVZELWdOb2lvQ2FFVGlHZ2R2VXVGTmFXWWN2Z3RWclNJNC13VHZ3bTA3bm5YbmlXZTZ2a053Wm05REpjTEFKV05tVkFiNklZQUpta241SlhVQQ?oc=5",
-      "source": "IndexBox",
-      "published": "Sun, 06 Dec 2026 20:01:12 GMT",
-      "category": "quality",
-      "categories": [
-        "quality"
-      ],
-      "tags": [
-        "Quality",
-        "Market"
-      ],
-      "market": "KR",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "Samsung ships first U.S.-made LFP storage system - pv magazine USA",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzdvTjBRX2UwaDM3MGk1TWxZUG5pcDJjZEVHdDVhNXpENmZibzNBNWFZeUR5SzZKQVE4al9jUXllQ1E0czRXX0pNM0E4dkM4VkdWVnl1UjF5UUo4Ykt3SDg2TUZkMVRTR2I1alFrVzg3ZHhfQ3QzYTlEaHBtTnlkM282aHd1QXpLLVYyajQzR3A?oc=5",
-      "source": "pv magazine USA",
-      "published": "Fri, 04 Dec 2026 14:20:04 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "LFP"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "CATL expands electric aviation push with Vision Aero eVTOL battery deal - CnEVPost",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52NUk2dk9EOGlDa0NvdEpkOXVrSkIybUdWQnNUdnpzWDdKdnNsVFA0ZmtweFF4OVJtWl8xUnlxaGdmU3RNb0tSdDRfWkJjQ2hFbHl4Vy14cjdtR2JtVEFwQ2xXQkdhVk1nWXBiMllFam5VRWhyR3Ew?oc=5",
-      "source": "CnEVPost",
-      "published": "Thu, 03 Dec 2026 11:29:46 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem - CnEVPost",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFZEcTR0enZJSlE2VkwzZHNxSTRZOXM2eDVxSjNTc2dGbVBYNnl5ekQydGNSMk1TdVRralJsU3hWWmw0NUczUnN6WU56aEhOajZkVXRRc0ZQcWRsdWt6dHZMNkE5TFpiS001SXBWQ180X2RxN21mdkVqcm9uR2tFNmlqWmduRGlnbWp1ZzU3RDZJR0drV0d2eHJKNF84eTg?oc=5",
-      "source": "CnEVPost",
-      "published": "Wed, 02 Dec 2026 02:10:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
       ],
       "market": "EN",
       "priority_score": 6,
