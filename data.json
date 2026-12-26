@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:51 UTC",
+  "updated_at": "2026-12-26 12:59 UTC",
   "articles": [
     {
       "title": "엘앤에프 6만8900원, LG에너지솔루션과 LFP 양극재 공급계약 - 잡포스트",
@@ -18,27 +18,7 @@
         "Supply / Order"
       ],
       "market": "KR",
-      "priority_score": 20,
-      "priority": "A"
-    },
-    {
-      "title": "엘앤에프, SK온과 1,600억 원 규모 LFP 양극재 공급계약 체결 - 아이씨엔매거진",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQTXpaeFVwT3NXV3dneUZuR2FIblk0MHY5YUU4SFVMMFhxU3hTU293LTRYZi1tUlEtWlN2bHlXNkZydWZTWHRKQkZlckd3X3ZLYWJDbUlPck1YR29TZ2ZBOXowb1pUS1JTaE5RTE9CRF9LOXktYS00cHFRYWEyall3UTlsRFFQNnptVHFBY2hQWjZkZjRqX0M5UGc5R2gtQ2ZXSzlmRkhKcFVoSklmTzQzaERWQWZEbnRXQTV1ekZpQ0NnOEViMjk2N0JDbVNyUlJHWE8wZFpDcHRUR0hCNTMwVnJmSndKV3k0Wnc4LWZsZjZWbERQWEhKMmxoS1ktcGktVjJSZUFpOUc5Wlp3RmlFUjdsU0o2OTZxT2diWkVfbTJQeDdIUjFjWW4zcElXQkRN?oc=5",
-      "source": "아이씨엔매거진",
-      "published": "Mon, 21 Dec 2026 04:20:59 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "L&F",
-        "SK On",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 18,
+      "priority_score": 19,
       "priority": "A"
     },
     {
@@ -156,36 +136,21 @@
       "priority": "A"
     },
     {
-      "title": "LG에너지솔루션, 북미 공장 중심 ESS 배터리 생산 체제 전환 가속 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1CQ0xndHVMNlJKZnU1TFFjeDJMT0lWLVlpUnFid01DQXNFU3l5azRuU3g4QWdwV0l6NnVQVm5rNXhUUGZyMEZjd3FYVjIxVEJOem04cXlqNWpjWHZYRDZaQnR5MTZhTXhGY1BNM1p4SU9hNWRvOWpmcC1jREtPNDF0SXpkeHNXZDBQc09WSHBodW1xQjdpTVRMWTl4T0lNcVY1Ng?oc=5",
+      "title": "SAIC-GM과 CATL, 6C 초고속 충전 지원하는 LFP 배터리 공동 개발 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xVkcwajNhMnVFZndndzlTUl9zX3FHb05oVVN6OEJwRFUzQ1FFcEpXdnUtbDBBa0UtOGFnVnRTRms0a0xhd0ExNEZGaURKNXk2RWF5blFidFcwNV9kbGc?oc=5",
       "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 19:12:55 GMT",
-      "category": "customer",
+      "published": "Fri, 25 Dec 2026 14:32:01 GMT",
+      "category": "material",
       "categories": [
-        "customer"
+        "customer",
+        "material"
       ],
       "tags": [
-        "LG"
+        "CATL",
+        "LFP"
       ],
       "market": "KR",
-      "priority_score": 14,
-      "priority": "A"
-    },
-    {
-      "title": "LG에너지솔루션, 미 랜싱 공장 가동으로 북미 배터리 공급망 강화 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HdWNTaUt6bXMyNnY1RGRHZHBaSDF6UzlJTjd2RVlnaktuTHhEQU4tWjFheEVEc3FldFlscVE5NUxua2JaNzlMUEZSenlMRHFXakRjUVdNQ0NOM0hEc3J3U0RvM2diM2hSeTMxb1JB?oc=5",
-      "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 15:15:37 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "LG",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 14,
+      "priority_score": 13,
       "priority": "A"
     },
     {
@@ -228,6 +193,38 @@
       "priority": "A"
     },
     {
+      "title": "LG에너지솔루션, GM 랜싱 공장 인수…배터리 생산 확대 가속화 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YY25SQXhFdzRzSDJxWThsZkpiUUxNN18zellocEtuMkttYngzSlVDOW9MS1hsQTl5amg1U0hxb09nTzAzYkNqNlplUlA?oc=5",
+      "source": "다나와 자동차",
+      "published": "Wed, 23 Dec 2026 16:47:47 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "LG"
+      ],
+      "market": "KR",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "LG에너지솔루션, 북미 공장 중심 ESS 배터리 생산 체제 전환 가속 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2UWhvOGZscUdhUW9rVF9VdFk4OTBaN0k1c29VU2JCTmRzTFZsRnlpRVBpOWIwTFFLQkFLcTQ1ZEtZZ1NxeERFd1JFc3o?oc=5",
+      "source": "다나와 자동차",
+      "published": "Wed, 23 Dec 2026 15:08:03 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "LG"
+      ],
+      "market": "KR",
+      "priority_score": 13,
+      "priority": "A"
+    },
+    {
       "title": "엄기천의 포스코퓨처엠, 국내 첫 LFP 양극재 대량 출하…'탈중국' 공급망 노린다 - 팍스경제TV",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PLUsxdkZ3cE5XQ0pxcjRWaEVPcVVkU1hoN1dkMURweWxFaWtRT2hUeTFwOUtKeS1CZmlQMDBTdnBPYlhVZ2RRMGF5LURKLUhVNVVqV3djR2NsdXM1S042NEZQVV9XNEpN?oc=5",
       "source": "팍스경제TV",
@@ -244,6 +241,22 @@
       ],
       "market": "KR",
       "priority_score": 13,
+      "priority": "A"
+    },
+    {
+      "title": "CATL, 중국 북부에 대규모 에너지 저장·전기차 배터리 생산 기지 가동 시작 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQNXJ4czNkMU1Za29LSmJGdmlXeXBuMTVLcWQtOUNJS0RGMFU3REhiTklIaW0xTkJMblJCcWxEUUxodDJDUnE4cTJYcUs?oc=5",
+      "source": "다나와 자동차",
+      "published": "Sat, 26 Dec 2026 07:37:22 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 12,
       "priority": "A"
     },
     {
@@ -264,34 +277,34 @@
       "priority": "A"
     },
     {
-      "title": "POSCO Future M begins LFP cathode supply for storage batteries - Solarbytes",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnR2bEJqeVhGb1ZLNUtTYVhrekh3S1NjLUlHMnNSRi1FNHJ4QTVuMF93SFg5NzdnYUJLZGRBbkdWaEZ3N1poU29pb0FLb0tSQUFSLTlwQmh0TU1hbGZVaHJTUVU1MGlGS29MczIwVTdSVFpkdWt1c0pVOUxvT2pRU20zWmV2NjFwanhBSHp5MDV1Wno1bG15ajJRRVF4UUQ5cXVGR1hweWFwb29TVW54VnhmZ29RU3BUeDE1WWthS0QtOTVOTGk5TV94WjJTd3kzOXU4?oc=5",
-      "source": "Solarbytes",
-      "published": "Fri, 25 Dec 2026 08:47:36 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "LFP"
-      ],
-      "market": "EN",
-      "priority_score": 12,
-      "priority": "A"
-    },
-    {
-      "title": "㈜LS와 ㈜L&F의 전구체 생산 합작회사 설립 승인 - 서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54dTdJeHhLdkllOS0tXy0zOEdvRDhEU0w4LWxRU0NjQmYzeGVmM2VscXVNbnBkdGdPT21obzl2UTk5RFBwUFZ3UkJmRVpGUUFqRnkyVGwzMlZxVjY0bnBBcFZxSThHTUs2NldUdl8wZXh5Ym5jYi02YXMwUQ?oc=5",
-      "source": "서울Pn",
-      "published": "Fri, 25 Dec 2026 06:51:00 GMT",
+      "title": "CATL, 스페인에 스텔란티스와 합작 배터리 공장 설립 발표 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0VBSGlHTGpqNFBmUk8xb2d4NDYtUDZ1MGpVSGdYZTY0RXlFVkZJQWljSHNvTXhlM1hvdGZIbm91QThBZUdiTFczQUtNSHFYc3NGNXpqZ3djS2ZPOTdNX213Y3NGZm9fa3RLVktYYWxVeXg1d0hESm9IYXlNbU94RGp5YmI0TXZtN2k0TklnMXBMTy1BU3k0Yk1HbkdwMkFrNUxETg?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 17:33:29 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "L&F"
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 12,
+      "priority": "A"
+    },
+    {
+      "title": "GM, CATL로부터 LFP 전기차 배터리 수입 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamNPbTRqdDk3ZlJCeHhfcWhHYWduYWFYSmpzY0Jwc2w3eC14VVg3VE01Q0NhZmZLQ1NVWlFzdXVGbExhR1BNbTNuUXozTGpYcUsycGc4OXRuU2R1T3Rfb20wLXlZT1Z2OW5jQzB2enBJY3J3ZWJRdXcwSVBLMVFoeXJSTG51UXRhR1dGTG9SM3MtVzlxb0lqS0M1cTdxWWFOalIwUw?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 08:40:03 GMT",
+      "category": "material",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "CATL",
+        "LFP"
       ],
       "market": "KR",
       "priority_score": 12,
@@ -327,24 +340,6 @@
       "tags": [
         "CATL",
         "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 12,
-      "priority": "A"
-    },
-    {
-      "title": "GM, CATL로부터 LFP 전기차 배터리 수입 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2xXYWpjVjZibXRBdkRQclVCb1JLbHpMam1Yd0Z2WWtMUFNwUERqa1B1d3hXblYyLThINHBaY2wyMGVaS2JPMjgyZ1ZpZGwyRFlVT3E4cEQtRVA0WVJNSU9BRHZBU3NkQWRfdXlpLXZfNjlFZUNNa2pjN1l5VjM1WWp1dEtBUGNfRzU5cGd1eE42c1pDZURHbnh3NXBja3ZDeWZVd0p5ZnE?oc=5",
-      "source": "다나와 자동차",
-      "published": "Thu, 24 Dec 2026 07:45:59 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "CATL",
-        "LFP"
       ],
       "market": "KR",
       "priority_score": 12,
@@ -506,6 +501,38 @@
       "priority": "B"
     },
     {
+      "title": "2027년으로 또 밀렸다…포스코퓨처엠·GM 캐나다 공장 가동 연기 - 한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16eTEtQWpyeXdIT3RtcFRUNy1GME5SMC0zdEF2OG96Yjlyd09qLUE0UDRKM21qN0trVUx4ay1fcmhMNWhPMzlZbVphc2dnQ2Z2WDBwZVVXOW13LXpkVHhxbTl2Nl9xcm1lQ3c4?oc=5",
+      "source": "한국신용신문",
+      "published": "Sat, 26 Dec 2026 08:54:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "POSCO"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "테슬라·LG엔솔, 미 미시건에 43억 달러 규모 LFP 배터리 합작 공장 건설 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83T01zZEg5M2xPRmluOXJfNk1xbDhoQXE2VW1GZFc4bERSdDhMZlhGZUtPSEpEaWZ6b1cxQlRnZHl6d2w1dnVmY0gyTHNXd0RqNWQ0QVVzTUROcmk0ZmVCSlRSZXNfWUhpSzVfVUJkOVg?oc=5",
+      "source": "다나와 자동차",
+      "published": "Sat, 26 Dec 2026 03:08:39 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "LFP"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
       "title": "LG에너지솔루션, 북미 배터리 핵심 소재 공급망 강화 - 다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zbm9nSElvUm1zNDVmVWNqMGNwT21ZelQ2OV81TWw3QVFkQkxLald4ZzJoSlducUtrWkFGazZsUkNjcFpweUJpTTVmeEtKOEtmbmc2YVVsbVFNTzhMWnc?oc=5",
       "source": "다나와 자동차",
@@ -517,6 +544,40 @@
       "tags": [
         "LG",
         "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "POSCO Future M begins LFP cathode supply for storage batteries - Solarbytes",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnR2bEJqeVhGb1ZLNUtTYVhrekh3S1NjLUlHMnNSRi1FNHJ4QTVuMF93SFg5NzdnYUJLZGRBbkdWaEZ3N1poU29pb0FLb0tSQUFSLTlwQmh0TU1hbGZVaHJTUVU1MGlGS29MczIwVTdSVFpkdWt1c0pVOUxvT2pRU20zWmV2NjFwanhBSHp5MDV1Wno1bG15ajJRRVF4UUQ5cXVGR1hweWFwb29TVW54VnhmZ29RU3BUeDE1WWthS0QtOTVOTGk5TV94WjJTd3kzOXU4?oc=5",
+      "source": "Solarbytes",
+      "published": "Fri, 25 Dec 2026 08:47:36 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "POSCO",
+        "LFP"
+      ],
+      "market": "EN",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "㈜LS와 ㈜L&F의 전구체 생산 합작회사 설립 승인 - 서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54dTdJeHhLdkllOS0tXy0zOEdvRDhEU0w4LWxRU0NjQmYzeGVmM2VscXVNbnBkdGdPT21obzl2UTk5RFBwUFZ3UkJmRVpGUUFqRnkyVGwzMlZxVjY0bnBBcFZxSThHTUs2NldUdl8wZXh5Ym5jYi02YXMwUQ?oc=5",
+      "source": "서울Pn",
+      "published": "Fri, 25 Dec 2026 06:51:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "L&F"
       ],
       "market": "KR",
       "priority_score": 11,
@@ -536,6 +597,44 @@
         "BYD"
       ],
       "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "[시장추적] ESS·LFP 대세와 PFE규제 대응에 모두 한발씩 늦는 에코프로비엠....원인은? - https://www.moneystorm.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SZTJwN2QxZHhBWGlQbjF5NkEwTjRabkg4WnN0RkNwRnVLVmRmck5mMXJEOFRxaGhZRXFjcGVaZlBCVERSTHY5bVN6dGpqamFrLUsxNUx0MEUwLVVWMlpUSEc5bnlFLXV1SlE?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "published": "Wed, 23 Dec 2026 07:59:38 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "EcoPro",
+        "LFP",
+        "Market",
+        "Policy"
+      ],
+      "market": "KR",
+      "priority_score": 11,
+      "priority": "B"
+    },
+    {
+      "title": "CATL ships first sodium-ion grid battery at twice LFP price with winter as the payback test - Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb042S1ljcV9TOVF2U1dveHpLNkgwZE1fdU03X3NxX08ycE8wZ2NuSmM1WVBSTllnVDUzMlExNkt1Rm5DZzFMUkNmX3Iyb3N3dTVza0ZiTUVMRWRHcGEwYVdHZ1FZcWlObWdQWHBZWk9KMUlhc3duVmxrT2VpODFtS3FDcVBHa2FsMmQyYUpNT0Y0RWYzcmxuWTBWODZLOXV3b05DYXlnSmx3d1ZQWHJVWFp0YTRRR2RqczhoQWpVZGZWSlFCYXVEek5GTWRDYjBBX1E?oc=5",
+      "source": "Notebookcheck",
+      "published": "Mon, 21 Dec 2026 16:22:00 GMT",
+      "category": "material",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "CATL",
+        "LFP"
+      ],
+      "market": "EN",
       "priority_score": 11,
       "priority": "B"
     },
@@ -612,25 +711,6 @@
       "priority": "B"
     },
     {
-      "title": "Samsung SDI, LG Energy Solution Target Q2 2027 for LFP BBU Production - IT조선",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IcWx6VkpybV83T1BPWTFUa2trak1wc0x2MjNhNnZIRmthZnFCVEQ2MHZIaVZ3WmVPblBmOEdpd1dsNEtMTHBkbms1ckxsVHY0dVYxZ0FoakxVZXM0aFl2LUhsWUsyS0kzVVZTLTVreVrSAXRBVV95cUxOZGo3U1R6R2RpQTJRQUNmaHBwQ0F4elNrUU5KRXpvUDkxeC1oM1JJSGtIMkN6Y1BueVl3aXg2UUtfbGd0Y05IYTQtQmJkRUZiUm9VaTFzZjNxN1lnWlRwTTFTQllwTldNMlQzS1l1UzVhcWxILQ?oc=5",
-      "source": "IT조선",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LG",
-        "Samsung SDI",
-        "LFP"
-      ],
-      "market": "KR",
-      "priority_score": 11,
-      "priority": "B"
-    },
-    {
       "title": "미 에너지부, 포드-SK온에 96억 달러 대출… 전기차 배터리 생산 박차 - 다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHFLUGdLYkh3NjAwaGlmYkJNVnNnYjFLajQ4LXFmV2R0N1V3WUVvMkJ1aGFkOXlZa0VzbXFFRTVqUElQQnN4RzRtQUFJZjBaR2RwTUpIajlvcHJKQW5iTk9YblZXX3FhbzhsTWdtWVVwTlJUcDI0WDlPYTBva1ViV1hYU2h6VUh6M09TV3pFVGtDc2JRVmxSYjJIOXRFandWSlA4Rg?oc=5",
       "source": "다나와 자동차",
@@ -647,26 +727,10 @@
       "priority": "B"
     },
     {
-      "title": "삼성SDI 헝가리 공장 감전 사고 4년…피해자가 한국인 감독자 추적 - KPI뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GWFVMT1c2czVlQ2xNeVgwVEVsSjBsbW9MaTZ2SFg0a0d1ZlNnc3FsNm5rVGJ3QXFuUW1UZU9XTU5ieVJMMElLRXY2TGlnODhTaTNjLWRSMNIBU0FVX3lxTE1CRXlmaHVPZ29WRzJ1Y0t3c01Ob2ItVERQMFB3dHRDZ1k2RWRTOTA0SURjWktyN3lFMVZQOE1odEUwNXc1SThRLW12cFYxMm41cWhN?oc=5",
-      "source": "KPI뉴스",
-      "published": "Fri, 25 Dec 2026 20:24:52 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "Samsung SDI"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
       "title": "GM, 삼성SDI 배터리 합작사 지분 매각… 삼성SDI, 미국 첫 독자 셀 공장 확보 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83R2pzUzM4OVBXYzZQOENVbzRhaGlseXdsczFLZThCOFdiMUd6UEZJSWw2QW8xSGt2bkN4YkZ4djV3R0htdUR1TDRRWnpubmdvRjdHZHQyUHh0UDVxRFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjNrM2J1Ylk5R1NPdnpONmdRUmhIS01XTWZORG9WZkpfVHlHOXBSRjJWYzJ2SFNUWUxsZXludlg3SVF5MWotVFhaUXlicDJiUVJRNkVIQkotNlZKWk9PQlpsZlU3WXl0OG9EcWpBSks5OHJoa2pGNnNzZ0FUYllkTVFn?oc=5",
       "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 19:15:25 GMT",
+      "published": "Fri, 25 Dec 2026 15:56:16 GMT",
       "category": "customer",
       "categories": [
         "customer"
@@ -691,6 +755,22 @@
       "tags": [
         "CATL",
         "Lithium"
+      ],
+      "market": "KR",
+      "priority_score": 10,
+      "priority": "B"
+    },
+    {
+      "title": "현대차그룹, 자체 LFP배터리 생산한다. - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SaXRxcHY0TXNQV0xuYTVYOU5nTWpDQWtWbDNkcThEMkJfWkgzcnZScnE4dUpWVjBnOG9ST0lvVTVfalEtVGhjbExwMTVHRUpCY0lpaHI2MU9pMW1xZlE?oc=5",
+      "source": "다나와 자동차",
+      "published": "Thu, 24 Dec 2026 02:03:45 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "LFP"
       ],
       "market": "KR",
       "priority_score": 10,
@@ -751,41 +831,6 @@
       "priority": "B"
     },
     {
-      "title": "[영상] SK온·네오볼타 '밀월' 강화…배터리 셀 이어 배터리 팩 공급계약 체결 - 더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvVWhHVmMxY3pOSi1Dc0FMa1U3OVR5Z0R5Ykc2M0dudGE1UWNPaXMyUF94TU5XYmM0WkJhYll1c01CUHkzdzVna2o5aHkxWDcyc2lpMlViczJiWFNCRTU5NnBiNA?oc=5",
-      "source": "더구루",
-      "published": "Wed, 23 Dec 2026 06:45:22 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "SK On",
-        "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "라인 바꾸고 공장 늘리고…양극재 3사, LFP 시장 선점 경쟁 본격화 - 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEZwRkRGOUg4TVY3WGV6NEVGd2s5aTNtV2VmZVAxbmZ6N0tNZ1NnQTJzNVZjZHpjTGV4WnlHVTVOanpNNm5PMUFKdmtLa3RJajZWMEhWaDVkZ2haVFVmR01wRGd2MmFCV3VJQk96OS03QWlKUXNnNV9JZUFMVnp4UA?oc=5",
-      "source": "이데일리",
-      "published": "Wed, 23 Dec 2026 05:54:32 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "LFP",
-        "Market"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
       "title": "엘앤에프와 '깐부'…순환형 공급망 함께 짠다 - 더스탁(The Stock)",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5laVdMaVdkNU5KM1JGSnpQRXBKUUQ0Umh3YjY3djJYOU5odEJFR25PM2JvQmdMdlJGVHV6THMzcE9xcnE0d3JlUEs1dzFDdWo4NzFzT3M0TS1BcUE3NGxqUndtZVdkWVFOQUE?oc=5",
       "source": "더스탁(The Stock)",
@@ -797,43 +842,6 @@
       "tags": [
         "L&F",
         "Supply / Order"
-      ],
-      "market": "KR",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "POSCO Future M Begins LFP Cathode Shipments - THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPVGMzRlFqZjZaeDhvOHdRWDVHQWdNMDBMZnc3NzEwTGh6cE5ldVprNURSWHFVbWNwN0RIbkZRYVI1TEFzOG8zcEVORExkVGlnNF9OUTI3YkhtcV9oblJKOFJoZ2w3WVE?oc=5",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "published": "Tue, 22 Dec 2026 22:41:25 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "LFP",
-        "Market"
-      ],
-      "market": "EN",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "포스코퓨처엠, 국내 첫 LFP 양극재 양산품 대량 출하 - 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZQmpZZHMycGdhQVNSVXI4TlU3NklrR0dWWWlrcnZTQVk5R0NjMU1jR3VROFd6Z0dVNkY1SDZGQkpJRk5jSnNld25CTHp3VkZTQmFuc1I0VTdXMkFVUkpMbGxWeTZlMDJXUjE5dmR4ZEfSAXRBVV95cUxPOGJZZERBOUU1dTNlOExydHpRX2VIVXlGSVc0ZGpFTnpaaUFWcUFQNGRkVHNlVGVVM0kwM1k4d3ktajYxam5lam9ReU1vQ1BnUXhoTVBKU2JkNUFEM096NjZEYUV0UXptazJLWlpiVW56WnQ2Sg?oc=5",
-      "source": "이뉴스투데이",
-      "published": "Tue, 22 Dec 2026 22:08:36 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "LFP"
       ],
       "market": "KR",
       "priority_score": 10,
@@ -877,6 +885,24 @@
       "priority": "B"
     },
     {
+      "title": "포스코퓨처엠, 국내 첫 LFP 양극재 양산 출하 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMXVJOXhDeEkydmhDaS0xNXNIV2JDbUJsN3lIRklUeTJjWklCTlBMU1lFbjNGT3Njd054MTlPVXlfNm96R2Ezb3lIX0I5OUpLZ1JyM19qQ1FLU2w3TUxwWGRPaHdmSGlRQ1JRa2tfVkl5VkdETFZ5VFVyUXItUE5ZTjZGa2_SAZgBQVVfeXFMUHkxYkc5cWtsbVdZVDBCWEtwRHYwM2c1cXc3WnNrNEUyc21nWTZudlFLWUlKQjBUY0lEYmdjeVN5VGx3dmVHSmw3a3VONEh3c3NvUWZYYXcyUE4xQ1hFRUtFREFLNFNBUWVObjM2NjBER3g5OS1DaTU0WFJ4bjZmUzBXSzVrQzV0QVVrc0FEa1RyMnFhNlBPclA?oc=5",
+      "source": "Chosunbiz",
+      "published": "Tue, 22 Dec 2026 08:31:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer",
+        "material"
+      ],
+      "tags": [
+        "POSCO",
+        "LFP"
+      ],
+      "market": "KR",
+      "priority_score": 10,
+      "priority": "B"
+    },
+    {
       "title": "POSCO Future M ships Korea’s first mass-produced LFP cathode materials - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2dTdEdBY0NEVXZtUTNvMEJZZmV0V1h4a2FLa0lMaVF5ZmZCa3ZPckJ0OVBHVkNiNVhmYkR6N2pFa0dXQ0t4cnp1emNTaTFGRDBmcHJ6dVk4OElSVk9LWVM2LWV1MmNwQ2FGd1N5ZFdjX0NXdHoydkF3ZWV2WHNiVUdR0gGWAUFVX3lxTFBqMU44QWFNZlF2RGVYWDMyNXo3Z2FrNVZHQjR6OV90NUJYMXVrWjhTMkppNHpyMkgxMVRCYmQxaGVNNWZKak1wNU1CNU80Y1FUYWowb2hKbFBuejRITTdqMFZ6NU9WTVJNaHIzQ2lDbUlDN2pjdW5tTGNtV1VvRVhzOW9SNk5rRkNKOE1Nd0dLN0t1dVVBUQ?oc=5",
       "source": "Chosunbiz",
@@ -895,10 +921,10 @@
       "priority": "B"
     },
     {
-      "title": "포스코퓨처엠, 중국 독주 LFP 시장에 도전장…포항서 배터리 소재 ‘새판’ - 뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TWJQRkl0NDZjZ281UkU1U1kySDlnaDNMQkg3QklfdjhmS2Q1MkZ3ZDd6SFZVT3N6U2YtRm9ieFZwbDlnaUtPcW54NktnQ19lTmh2VE5paURrZ3VBMHc?oc=5",
-      "source": "뉴스투데이",
-      "published": "Tue, 22 Dec 2026 07:36:00 GMT",
+      "title": "포스코퓨처엠, LFP 양극재 첫 출하…ESS 시장 본격 공략 - 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SUkNmX3UzV1Y3eUQ4UGlTemd5cUd1cHBacWt4cTFmczZkdUNoTUdMTktEX0UxWDIxS3pHQjI0QkFQTEhHamhoRlh4MWc1RVBIUWFJX2l3?oc=5",
+      "source": "지디넷코리아",
+      "published": "Tue, 22 Dec 2026 06:59:26 GMT",
       "category": "customer",
       "categories": [
         "customer",
@@ -928,25 +954,6 @@
         "LFP"
       ],
       "market": "EN",
-      "priority_score": 10,
-      "priority": "B"
-    },
-    {
-      "title": "포스코퓨처엠, 국내 첫 LFP 양극재 출하 … 美 ESS용 공급 - 뉴데일리 경제",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Edzl1MXJ2aVA0akFFMG5VQ0xwS1NSbWhIWmVzOXhyc0pQNjFqdGExTkE5NDhyS1R1b2s3ODUxVDE2WHR5VjRicHZpbDRVZWdzcEo5OXdUand2cVZnRjZ6T2lsU1d0UklxYlBtOXNQN2c3VDk0bWg2OV9Ja9IBgAFBVV95cUxQXzd3MmJJWm82VDZVdXpkdWdBb3NzNHh0c29MenZydVZ2LTl4MzJVWEc2YXZCbS1kY0wwSDNFUktzdHkzZENGbWRkUkNON3lGMFBibnp2VkI0blNqblVHZHN3R1lmWm80TVZSbjFZbE8wLUJ4ZDdteXhxUWVobDRCZw?oc=5",
-      "source": "뉴데일리 경제",
-      "published": "Tue, 22 Dec 2026 06:27:25 GMT",
-      "category": "customer",
-      "categories": [
-        "customer",
-        "material"
-      ],
-      "tags": [
-        "POSCO",
-        "LFP",
-        "Supply / Order"
-      ],
-      "market": "KR",
       "priority_score": 10,
       "priority": "B"
     },
@@ -1058,81 +1065,32 @@
       "priority": "B"
     },
     {
+      "title": "중국 CATL, 배터리 열화 테스트서 경쟁사 압도... 모건스탠리, 최저 열화로 성능 우위 평가 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWnEtaVc4V3BRUG5yWEpNYzM5amxGZS1OUWVKLWMzbGo4b3NPNF9NVkc1dXVCdURpV01iaDlYdENZRXdxWGxyOFJFV20zZlZsRFk1enZHd0QzY25FUjNtTklYalhSbVNZLXR1Y1gteFVEZGRYSjVCbXZVck51b0t0SjFXZVRiY01XNTFEMVdkaWtfM0pEdjlSYVQ3Q1I?oc=5",
+      "source": "다나와 자동차",
+      "published": "Sat, 26 Dec 2026 06:51:00 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
       "title": "GM, 신형 볼트 EV에 중국 CATL 배터리 탑재... '일시적 조치' - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU1QVjI5YXZxRlZCWjNhMktXNmw3YVFYS3JOc1NqcVEwWnhlMWFBV01xZWpyVngwQW04cGVWUUxOeDNRN2V5cXJyaTJWeXZjamRaZjdPMWFYZzFqOHgzVzI3MlNwd21nU0RPdHppbzNFWTFwVVdUclF2MHFyaThBT0FoRUtMdFJXZnlva1NoLWRneXFMa0pMRVVEcEYtSUhLa0pwVA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUExXc2Uya09VcHpjNFcwajdxeEJzdXE3Xzg0U05hbnVIQ2tsZmN5UEp3aDVUT2owdHJGYkZWYjV1RDA5ajZGbzltazJwUnBQNEg5T2xKa292WDh5cUNVOVE2NUtObkoyc2g0MFNBajFKUVRKZVg3YlFGcjhqWjgwSVdzMElOZw?oc=5",
       "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 18:07:13 GMT",
+      "published": "Sat, 26 Dec 2026 05:49:03 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
         "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "중국 CATL,충전 대신 1분 교환 배터리 스테이션 2,000곳 돌파 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2xOVkFVSHp4eF9Bbl9vWkxJbjJnMUlDeUxRd1YwaUw3TUwyU0N5azVaTHB5WFJmNHhRTHFpVXNHTE9QUU82bjlUa19MTVBPb0pqWHFHNmk2ZlRNcUVncGlMUlM5bWdtSGF4ZnI3dV8tdjNnUXVBaVVOU0k5c01IR0NlLXZDN0RxOU1fbXNoNDVOT2JDS2Y4ZE92X001MGdDSUlnSg?oc=5",
-      "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 13:14:01 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "CATL, 무역 장벽 뚫고 미국 픽업트럭용 톨(Tall) 배터리 개발 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOURvbEtMVC1ZVnpyN1p4RnNXRHJBb3lLb0NLV2N6QnV3cEFPakluYnR1ZmhFek1uNmoxQy1FQ1VDZGQ1X2FsVURjb1RZUlhwUEU3aksxNHY0NDE0MVo2M3BEYmNMVTRrR3BsMkg4ZnV0SUc2cEdJWHFQcmtvWVVCSnJtWER1QzFYUDU0MHBESTRjcUp4dHFsTlRPWHg0OW10dTdN?oc=5",
-      "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 11:52:45 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "CATL, 나트륨 이온 배터리 시대 연다…12월 양산 돌입 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hOTJzVlZxTFFZd0hjV2lrTmJ6cjRhbWE4OWJjOTA0SG55ZDdlYS1Rcnc4TXo2eU9xeEZ0Sy1qbFhFRGNaYmM5Y0dCMHVwRGFwSHVfN1dlNFJmc0pEc1NkLS1n?oc=5",
-      "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 09:01:06 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL"
-      ],
-      "market": "KR",
-      "priority_score": 9,
-      "priority": "B"
-    },
-    {
-      "title": "CATL-하이퍼스트롱, 세계 최대 60GWh 나트륨 이온 배터리 공급 계약… 상용화 가속 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XS2tTU0Q3UlFuVE5ET1JOWFBlVU0yOExydXMyNkhVWE9DbHJ1WTJhb1FWWmlUekZrWk1kbzNDaHA1a3N0LTl4ZG5ZOUEyQ2tsRGx2anFkMm8wTmZzUWtYY0FR?oc=5",
-      "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 08:55:43 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "CATL",
-        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 9,
@@ -1140,9 +1098,9 @@
     },
     {
       "title": "CATL, 나트륨이온 배터리 양산 본격화 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yNWtYbnZGem4zbVNvSm5XR1JRU0hvYkVkNU5XUU5SbGNCVk1SREZ1TWtPbGhRaGhTTDViZkIzNW82QzBQZWw2N19MSElXVGtTQWV4T1d3S3gyZ1JfQnI0cm5B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdmZZSDZaeEEybm1tOUgtV3lJVDROeUdhNFhNVHpGdFdBSkNuR2RsaW1XNXpycDJQZFZ1ZlFUSDhvYmFkYUQ4cUdUc2gxY0trTzNZZzFOYTM5VFRBbXJaRUhLTno5eVhCMmdBd3BuQ254bHJ1QmJYT0tDRFRQelZjRG1MWWZwOTAzLS1YQTBmcTU0bzU5MEhsYmRTYWI3UQ?oc=5",
       "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 08:53:38 GMT",
+      "published": "Sat, 26 Dec 2026 03:31:34 GMT",
       "category": "customer",
       "categories": [
         "customer"
@@ -1155,17 +1113,49 @@
       "priority": "B"
     },
     {
-      "title": "CATL 2025년 순이익 42.3% 급증, 글로벌 배터리 시장 지배력 확대 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRVm92VXB0TTVjeXgwbDZyclgwTXI0dFIyU2pSWFZUNUEwa245ZUlZM240NXI3b2xEY0hLMWpNeWFHNVJuY3MxcFI0VUp5SWM1WUkwWG5ldjVhUWVxejFUcHZB?oc=5",
+      "title": "테슬라 4680 배터리 위기설 확산... L&F 공급 계약 99% 이상 급감 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXhUUXdGVXdBZVZFb2Qxd2FRUDdmR3VzNS0wUS10c1g5NEVxMWlkVGpCVG95ZXdSV2c4LUNURHk3cVNKeldGRjZWYm9OUDY0bG9INXQtMjhsc2VkQlRRVHlDZE9WUVhhaWdMNF9EWloxamR0Qmk5T1Q1dDBFemw0cEtVb3pxZkpVQzRHdzZXdEk4cUVkaVpWSW5tU3drYVZEVzVkSw?oc=5",
       "source": "다나와 자동차",
-      "published": "Fri, 25 Dec 2026 08:22:46 GMT",
+      "published": "Fri, 25 Dec 2026 18:34:20 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "CATL",
-        "Market"
+        "L&F",
+        "Supply / Order"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "CATL, 에너지 밀도 175Wh/kg의 최신 톈싱 버스 배터리 출시 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EanNBVGhuOXM4OVpJOEtkckUwOFdBeUlkZGVTMGRrb29IQi1ZbWo4czRLQ3llTVl5S205QUZyOHV2MU5xOU11SzdHVWR6UGVKZ3RNaVdNLUVSazA1R2NlQm4zUTV1TEVFNmxXTVBybw?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 18:12:21 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
+      ],
+      "market": "KR",
+      "priority_score": 9,
+      "priority": "B"
+    },
+    {
+      "title": "CATL, 전기차 배터리 판매 호조 힘입어 3년 연속 이익 성장…1분기 순이익 139억 위안 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFlkdlBfUnFlUTc3elk0MDhqV1VNMVotZlVOUThWSWlsaVEwX1RpalpXa255RFJKbmNrZGRVTEh3NUZQZEVHUlpma1hpbHRlaUNXdllDWlUwam9OZVB4UDZiOWlMdksyekdMTDVlY1E1WFdydVgwNnZqSWdnTzJubUZKSVhTdkdoY1MtUzlrdFhlX1YxaVd0TW1lMEZRQ0ZEY3RlM1NB?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 16:18:53 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "CATL"
       ],
       "market": "KR",
       "priority_score": 9,
@@ -1258,6 +1248,22 @@
       "priority": "B"
     },
     {
+      "title": "Victoria urges residents to dispose of lithium-ion batteries safely - crossroadstoday.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1NxcEJ2cmpwMXdBcWtqU2tLZ1gyQmJxQ1QzVk1oUlVING1UVjk2bWhITVNfbEJuaWNJdzdtNUItY2s3Y1liYUJwa3dHbk0wRHBDNzBQX1o4ZnFNMlpXZ2RpV3dPSEE3cktKQTAyX085RGljaS1ZM2NuNUNBOEF4RW9Oc3JwSk9CMUJLMnNtUnJ6NXBsSGVxU0NjNlBTVXB1NElyTHhXYWFOelJmWGc4blJlVWdnRUtIanVfZzZ0U0pkZ3ZKT3BpZWJCUmVqeTFVa3EzN2ZWSE1OdXRpVVF2bHpWelJrSnNGQmY3Y21OU1JaYjVwWTlVWg?oc=5",
+      "source": "crossroadstoday.com",
+      "published": "Sat, 26 Dec 2026 09:00:00 GMT",
+      "category": "material",
+      "categories": [
+        "material"
+      ],
+      "tags": [
+        "Lithium"
+      ],
+      "market": "EN",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
       "title": "Fire marshal warns about lithium-ion battery gifts, says read labels and don’t charge overnight - WTVG",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI1ZGhISE1IYUY0RVkzZHktbTVQbUc4WXJBTVNHTFJIVkNiOEoxbjNyb0RzMEhQcTZpMFNNcGxUdnIyQWk2MkpsOVlka3d5c1cwbXJNTURaMjNnWno1VUVsc20wU1FoUnpzMXBxSkFpYy1BaVlyRHlLRGNPQ2lURDhpZklHVXVJTmkzbl9vaTZpX2s0STR3RUYyazFuTXRRLTktV0hXNkFWQ0pMTGVteWo4d1hwd0FaSXhONjZzcWfSAdQBQVVfeXFMUDljOGwteDk5VzNxM25Sc1RYQVhzQ2F5UjUtRHhDRi16ZGhzemdkbWpQNER3S0xfb1VmajJlNXY1R2RaQl9KR3p5eGJEZU1nQnZnTXBYeHFhb1RBWkhiQWpfQUl3QzctMWU0a3oxRlVnX3JJNFpueWNTaEZlbFhKSVRWVnRlLXVYMk9rNlVFRE1vdTlYTG54cy1mVDdfN2Y2ZGpKN1QzRERvNG9qbS1WTTRveGZMOHNWQlczLVBiZWQzSXBkeVE5Ungta0l0WDRUeTFhUG0?oc=5",
       "source": "WTVG",
@@ -1274,18 +1280,63 @@
       "priority": "C"
     },
     {
-      "title": "일본, 폐리튬전지 수거·운반 기준 내년 4월 강화 - 비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTG5Qczg3OFRJZ3hmb3BSalVjWm9fMGlpSGFhZGV0NlMtaGQ5YVA5QjdpMlpYNlRSZmFNY2FxRkhndS1ZZzFJRjlUZTRIb3VvbUczY01Uc2Zfd2hhcnUwTTZsUFowQQ?oc=5",
-      "source": "비건뉴스",
-      "published": "Fri, 25 Dec 2026 20:08:33 GMT",
+      "title": "SK온, 매출 0원 계열사에 배터리 1006억 판다…반년 전 12억에 사들인 곳 - 뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZHMwUTZVbFVOZjhGMGItUk9WWlNGNE1seTU1Rllybm9SdjBRRlpDYTAyY0VieXg1OThMN3NKR19KR3RVRTNRVVliWGh1NHkyWlhrbnRlcno3SEdqWkxIU3pzbVlxUWttTnA4d205V0FKUDBkc3J2RGpVV0Y0Qk9KUi0tdTFWUUtkdVJVaHhRZTJPc1V5RGRneWFENDZuU3E4TUFTU1NJQ0hqVEhlaERuM0FxMkhDT1RHOG9aMkZFTWhKbUZVZEMySldGQmV6Q3Z2bS1HdXhDaFdxQnJxdWw5YWd0cVRjNG91SjMyaXZKdldDRW5DSGZLVW51d1VqSFk3ZW1GRHRrX1ZObF9Ic3FTajB6YUJLSHNmOUtocVRiM2JNNEx5OUV2LUJRVzRvTTVTQWp4eXJtVQ?oc=5",
+      "source": "뉴스필드",
+      "published": "Fri, 25 Dec 2026 12:32:16 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "SK On"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "토요타, 중국 시장 겨냥한 bZ5 EV 출시… BYD 배터리 탑재, 1만 8천 달러부터 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFNKcWxhZUFOR09acWc2aHdheE5YbGZWM3dFeXpqTmxUSjJ2djBSeDBCaE9OTkR5eUpXS2VxRm43Z29zZXhwcVFWYWYySTlZakstVjFLNm9vTzgzdHp4amFRN1ZtYXBLWlZ0eEFVYjJqMEM4UEE3OUxqYjUxbTJPdWhEb2FURlhiWFFuX001NXFzZzZ4VUszamFXdFoxZUN5VlpPMnVHRl8?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 12:26:11 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [
+        "BYD",
+        "Market"
+      ],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "LG 에너지솔루션, 튀르키에 GO 에너지와 EV 배터리 팩 공장 설립 합의 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNU5iamtDQnJDNDFCLWxoSXdLcGFpMHR0dHdPUlJBNVlNOXdWTWtBWnpaNXlKa3ZIWndWMThCV1lHeE53X0VnSnhmT0lPV0pDSUxfanVzUE9XYmtsMVZKSF9mR0dUN00yNkpYbFpJaDRqMU1QZElMcXFEWWw5Tlp5dHFDVktsT0tXU2duY05pUksyWk1ldWRFMEx6WFZyN0dpVEpPNA?oc=5",
+      "source": "다나와 자동차",
+      "published": "Fri, 25 Dec 2026 12:11:20 GMT",
+      "category": "customer",
+      "categories": [
+        "customer"
+      ],
+      "tags": [],
+      "market": "KR",
+      "priority_score": 6,
+      "priority": "C"
+    },
+    {
+      "title": "This American Battery Could Break China’s Grip On The EV Supply Chain - InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QR0QxdEpVUW5DdjBsLXQtT01jQWNNZWt2cF92eHR0cktWSGROOTVQU1VNNzRwY1M2cVhlWl9uM0tFR01COTdsRk5zbWJLSUVOZDdHWmphelJEM09pbDRmYWFGbTlOT1NPbVdOTFhscjV0Zk1lTDRxamNNeVU0dw?oc=5",
+      "source": "InsideEVs",
+      "published": "Fri, 25 Dec 2026 12:09:23 GMT",
       "category": "material",
       "categories": [
         "material"
       ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "KR",
+      "tags": [],
+      "market": "EN",
       "priority_score": 6,
       "priority": "C"
     },
@@ -1339,10 +1390,10 @@
       "priority": "C"
     },
     {
-      "title": "중국 샤오펑, BYD 배터리 탑재한 저가 브랜드 모나 6월 출시 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSFBYVjZmeG5SNVRqblo3U0NncWpVYWM3d1BIRUQtSUsyTzh6Mlg2OEhQZGNTcWxFT25ibHY5RC1NeDE0TVBjbFg0U24tRWY0Q3VGd1RzVXFKaWtoQ1kzXy1nSm5FdjdHbXVpaGJnbw?oc=5",
+      "title": "'차세대 배터리 경쟁 본격화' BYD, 2027년 전고체 배터리 EV 예고 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vWHNCd2lxSVVONDU5aGpCQVVscjZ5MDlsMDZqbXFpaUlpWVpDS094TklQTUpGRTV2cmhRZ0tpQXdsRGNkVWQzcjJWQUUwUnZkTDFGNEpjbFJjWm9Ic2pXTV9B?oc=5",
       "source": "다나와 자동차",
-      "published": "Thu, 24 Dec 2026 13:27:53 GMT",
+      "published": "Thu, 24 Dec 2026 11:16:32 GMT",
       "category": "customer",
       "categories": [
         "customer"
@@ -1486,32 +1537,33 @@
       "priority": "C"
     },
     {
-      "title": "BYD, 1만 회 수명 3세대 나트륨 배터리 개발… 전고체는 2027년 양산 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwY0dZWGFYX1Z0UEk4bHM2SUZPRXpadFY1TjExWkczYjJHcDRHdmhqV05PQTFDTEM0QjVyZHpwanN2VFZQVGwyUHlaVHo?oc=5",
+      "title": "포스코퓨처엠, 일본 완성차 업체에 배터리 음극재 공급 계약 체결 - 다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuT09wYlpqcmoySVlCSVpxQzAxNzZ4NW5XbjgxQWpoanh3RXNrY0xWZXNLaUsxQ0JZQmNvTUpEeEc5NnFIR0ZWeUVQYmM?oc=5",
       "source": "다나와 자동차",
-      "published": "Wed, 23 Dec 2026 15:39:16 GMT",
+      "published": "Wed, 23 Dec 2026 09:36:17 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "BYD"
+        "POSCO",
+        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
     {
-      "title": "현대차, BYD 배터리 탑재한 중국 전략형 전기 SUV '일렉시오' 3분기 출시 - 다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43MG0xZHM0NXR4Z2FPNVpwSUdRS1JleC1VRXpjSW5kWlJaVmlmR3RfcGs0UHBlZzJ0cHBPLS1IR3ExcVZHUjVJUEh4eEE?oc=5",
-      "source": "다나와 자동차",
-      "published": "Wed, 23 Dec 2026 08:15:00 GMT",
+      "title": "K배터리 3사 ESS 수주 '순항'..연말까지 뒷심 발휘 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZ2Q3aEIwaWxzVmtmTUcydTJsRG1FS3ZZYnNkNWpFS0tEWDEyUGdxZHM3MGp3Y3hKa3dBVnVBZ0UzY2xpM0hwZXNRS25EN2dxSnppYkRkUGo2dWtZQmRZT1lTZ0t3VzV6ZWduUdIBckFVX3lxTFBSR05BTkJxOC1oQkNWMzR6Yjc4dDUwakRpRjlYM1kxblc2TzA2eDY0RnNBUS1GYkNqdmI2ekNwZG9sRWNoNThiVjVGVWdJUmhYaXJwYjVxTTI1LUppTzk5aWVLbG9ib0JmMTZNeW1wVzUzQQ?oc=5",
+      "source": "머니투데이",
+      "published": "Wed, 23 Dec 2026 08:40:00 GMT",
       "category": "customer",
       "categories": [
         "customer"
       ],
       "tags": [
-        "BYD"
+        "Supply / Order"
       ],
       "market": "KR",
       "priority_score": 6,
@@ -1569,22 +1621,6 @@
       "priority": "C"
     },
     {
-      "title": "POSCO Future M Secures 420.9 Billion Won Anode Supply Deal - THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01N2JlTDFFQlQ1OUdLMEVobUhVQ3I0N0g2Z2VfLThXTDBIMk1XaU0zOHBmblF2XzJRbHBGZHJkUzlwb25sOW1rM2NaNXM3UXlBX3IxNVB2Z0tydGRRLW05Sl9WYUdhZzA?oc=5",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "published": "Mon, 21 Dec 2026 09:40:44 GMT",
-      "category": "customer",
-      "categories": [
-        "customer"
-      ],
-      "tags": [
-        "POSCO"
-      ],
-      "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
       "title": "POSCO Future M Emerges as Global Force in Battery Anode Materials - Seoul Economic Daily",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb05YN2ZaR0s4MXBOQURPNC1MSGNWNkNsRV92N3ktY1VnMjJ0cnF0dEJyUl9YTFFaOWVCTDhoWmduZC1YaS1uZGFMX09BNmliLVg0S0VrNmx1NzVaZHVScFNsaTZGV1QycUhJTHBRa3R6a1hpLWlTZWhJVlowM1ZYZG9fZGJycFhDdVRNRjlhWGJrNEFrQzlXWFVjOTNkTU0?oc=5",
       "source": "Seoul Economic Daily",
@@ -1629,22 +1665,6 @@
         "L&F"
       ],
       "market": "EN",
-      "priority_score": 6,
-      "priority": "C"
-    },
-    {
-      "title": "자비스, 원통형 배터리 X-ray 검사장비 수주…파우치·각형·원통형 세 형태 모두 수주 실적 - 동아비즈니스리뷰",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vUld6SC02YUhZX1ZCVUd5dmdRRm5HeXZyS0tRZ0c1eGpMQlZwejYtcmNJS2R4VjNmQ0pnM0lEd1UzRXlYMW5tNUlaczZsV0pWbDUwNENIQzNTNlJRVlE?oc=5",
-      "source": "동아비즈니스리뷰",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "category": "quality",
-      "categories": [
-        "quality"
-      ],
-      "tags": [
-        "Supply / Order"
-      ],
-      "market": "KR",
       "priority_score": 6,
       "priority": "C"
     },
@@ -1698,42 +1718,10 @@
       "priority": "C"
     },
     {
-      "title": "Indian Battery Recycler Wins Nagoya Pitch Contest, Proposes Domestic Refining of Critical Minerals - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0bVotQldnc2oxRmxSSFNZZm1tanlpaF9sdE1pVnpyV0ZxTmJDcDNrR1QyY2NrN3RqSFZ0RmtxOHlIY0ZZelJjeEJoajFmTUVYVjNSeXF2eDFhTkpqeTVDREZHZm5KN3pBSzhPSUZxLTVIcm1jN0E?oc=5",
-      "source": "BigGo Finance",
-      "published": "Fri, 25 Dec 2026 03:05:00 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Critical Minerals"
-      ],
-      "market": "EN",
-      "priority_score": 5,
-      "priority": "C"
-    },
-    {
       "title": "Lithium battery-powdered device causes fire on flight - ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xcEIyWDFpOS05REhTcllCMHMyajRIUUJ1ZzFoa1BYTXY5SVlZeEJXVlV4VHdMNDFHdWVncTBYVWNVU1RrQ05uR0ZZV18?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "published": "Fri, 25 Dec 2026 00:37:19 GMT",
-      "category": "material",
-      "categories": [
-        "material"
-      ],
-      "tags": [
-        "Lithium"
-      ],
-      "market": "EN",
-      "priority_score": 5,
-      "priority": "C"
-    },
-    {
-      "title": "State Fire Marshal urges caution with toys and electronics powered by lithium-ion batteries - BG Independent News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2ZRc1AzNHlPREFWT1lJSDh2bWgzZnVZLXBhMlprZ3BDTHZPVjRxV3pTTFhxakx2UTVJUXp5Y2MtQXJTWmJlYUVpZXJHWkZLVnNBTXhiWU9xSkpLdU5pRlU1Mk04dTZ5b3IzUkNwNGZ4Vkt1QThub185TFFQSl9EdW5FSlRNSTlBZ2h2LUFobEJpV0N3cjBPa0JEbDg2UTRVUzRWTXhGcW5Ha3JSX0g3Z1c1SjNXeTRkWDJ5czEwLU8?oc=5",
-      "source": "BG Independent News",
-      "published": "Thu, 24 Dec 2026 23:03:22 GMT",
       "category": "material",
       "categories": [
         "material"
